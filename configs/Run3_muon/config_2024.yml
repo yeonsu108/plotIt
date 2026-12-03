@@ -61,7 +61,7 @@ systematics:
   - btagSFlight_correlated
   - btagSFlight_2024
   - pu
-  - toppt
+  - toppt: {type: shape, on: 'hist_TTto(2L2Nu|LNu2Q|4Q)'}
   - muid_stat
   - muid_syst
   - muiso_stat
