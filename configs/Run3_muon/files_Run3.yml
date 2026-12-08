@@ -1,5 +1,5 @@
 
-'process_0812_v6/muon/Run3/hist_TUMuTau-LFV-Vector.root':
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/Run3/hist_TUMuTau-LFV-Vector.root':
   type: signal
   pretty-name: 'LFVSTuv'
   cross-section: 0.5266
@@ -8,7 +8,7 @@
   yields-group: '3ST LFV \cPqt\cPqu\mu\tau Vector'
   order: 3
 
-'process_0812_v6/muon/Run3/hist_TTtoUMuTau-LFV-Vector.root':
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/Run3/hist_TTtoUMuTau-LFV-Vector.root':
   type: signal
   pretty-name: 'LFVTTuv'
   cross-section: 0.035555
@@ -16,40 +16,40 @@
   group: GLFVTTuv
   yields-group: '7TT LFV \cPqt\cPqu\mu\tau Vector'
   order: 4
-'process_0812_v6/muon/v12_2022_postprocess/hist_Muon.root':
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022_postprocess/hist_Muon.root':
   type: data
   pretty-name: 'Data'
   group: GData
 
-'process_0812_v6/muon/v12_2022_postprocess/hist_TTtoLNu2Q.root':
-  scale: 0.04669710603632244
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022_postprocess/hist_TTtoLNu2Q.root':
+  scale: 0.04641840469412653
   type: mc
   pretty-name: 'TTtoLNu2Q'
-  cross-section: 405.75
+  cross-section: 405.75  # 923.6 * 2 * 0.3258 * 0.6742 (13.6 TeV NNLO+NNLL)
   group: Gttlj
   yields-group: '2\ttbar LJ'
   order: 6
 
-'process_0812_v6/muon/v12_2022_postprocess/hist_TTto2L2Nu.root':
-  scale: 0.04669710603632244
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022_postprocess/hist_TTto2L2Nu.root':
+  scale: 0.04641840469412653
   type: mc
   pretty-name: 'TTTo2L2Nu'
-  cross-section: 98.04
+  cross-section: 98.04  # 923.6 * 0.3258^2 (13.6 TeV NNLO+NNLL)
   group: Gttll
   yields-group: '1\ttbar LL'
   order: 7
 
-'process_0812_v6/muon/v12_2022_postprocess/hist_TTto4Q.root':
-  scale: 0.04669710603632244
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022_postprocess/hist_TTto4Q.root':
+  scale: 0.04641840469412653
   type: mc
   pretty-name: 'TTto4Q'
-  cross-section: 419.82
+  cross-section: 419.82  # 923.6 * 0.6742^2 (13.6 TeV NNLO+NNLL)
   group: Gttjj
   yields-group: '3\ttbar Had'
   order: 8
 
-'process_0812_v6/muon/v12_2022_postprocess/hist_DYto2L-2Jets_MLL-10to50.root':
-  scale: 0.04669710603632244
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022_postprocess/hist_DYto2L-2Jets_MLL-10to50.root':
+  scale: 0.04641840469412653
   type: mc
   pretty-name: 'DYJets'
   cross-section: 20950.0
@@ -57,8 +57,8 @@
   yields-group: '4Z+Jets'
   order: 29
 
-'process_0812_v6/muon/v12_2022_postprocess/hist_DYto2L-2Jets_MLL-50.root':
-  scale: 0.04669710603632244
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022_postprocess/hist_DYto2L-2Jets_MLL-50.root':
+  scale: 0.04641840469412653
   type: mc
   pretty-name: 'DYJets'
   cross-section: 6688.0
@@ -66,116 +66,116 @@
   yields-group: '4Z+Jets'
   order: 30
 
-'process_0812_v6/muon/v12_2022_postprocess/hist_TBbar_s-channel.root':
-  scale: 0.04669710603632244
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022_postprocess/hist_TBbar_s-channel.root':
+  scale: 0.04641840469412653
   type: mc
   pretty-name: 'SingleTops'
-  cross-section: 2.278
+  cross-section: 2.360  # 7.244 * 0.3258 (LHCPhysics 13.6 TeV NNLO)
   group: GSingleT
   yields-group: '5Single Top'
   order: 9
 
-'process_0812_v6/muon/v12_2022_postprocess/hist_TbarB_s-channel.root':
-  scale: 0.04669710603632244
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022_postprocess/hist_TbarB_s-channel.root':
+  scale: 0.04641840469412653
   type: mc
   pretty-name: 'SingleTops'
-  cross-section: 1.43
+  cross-section: 1.477  # 4.534 * 0.3258 (LHCPhysics 13.6 TeV NNLO)
   group: GSingleT
   yields-group: '5Single Top'
   order: 10
 
-'process_0812_v6/muon/v12_2022_postprocess/hist_TQbarto2Q-t-channel.root':
-  scale: 0.04669710603632244
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022_postprocess/hist_TQbarto2Q-t-channel.root':
+  scale: 0.04641840469412653
   type: mc
   pretty-name: 'SingleTopt'
-  cross-section: 87.75
+  cross-section: 97.76  # 145.0 * 0.6742 (LHCPhysics 13.6 TeV NNLO)
   group: GSingleT
   yields-group: '5Single Top'
   order: 13
 
-'process_0812_v6/muon/v12_2022_postprocess/hist_TQbartoLNu-t-channel.root':
-  scale: 0.04669710603632244
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022_postprocess/hist_TQbartoLNu-t-channel.root':
+  scale: 0.04641840469412653
   type: mc
   pretty-name: 'SingleTopt'
-  cross-section: 42.25
+  cross-section: 47.24  # 145.0 * 0.3258 (LHCPhysics 13.6 TeV NNLO)
   group: GSingleT
   yields-group: '5Single Top'
   order: 14
 
-'process_0812_v6/muon/v12_2022_postprocess/hist_TbarQto2Q-t-channel.root':
-  scale: 0.04669710603632244
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022_postprocess/hist_TbarQto2Q-t-channel.root':
+  scale: 0.04641840469412653
   type: mc
   pretty-name: 'SingleTbart'
-  cross-section: 53.028
+  cross-section: 58.79  # 87.2 * 0.6742 (LHCPhysics 13.6 TeV NNLO)
   group: GSingleT
   yields-group: '5Single Top'
   order: 15
 
-'process_0812_v6/muon/v12_2022_postprocess/hist_TbarQtoLNu-t-channel.root':
-  scale: 0.04669710603632244
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022_postprocess/hist_TbarQtoLNu-t-channel.root':
+  scale: 0.04641840469412653
   type: mc
   pretty-name: 'SingleTbart'
-  cross-section: 25.532
+  cross-section: 28.41  # 87.2 * 0.3258 (LHCPhysics 13.6 TeV NNLO)
   group: GSingleT
   yields-group: '5Single Top'
   order: 16
 
-'process_0812_v6/muon/v12_2022_postprocess/hist_TWminusto2L2Nu.root':
-  scale: 0.04669710603632244
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022_postprocess/hist_TWminusto2L2Nu.root':
+  scale: 0.04641840469412653
   type: mc
   pretty-name: 'SingleTbartW'
-  cross-section: 4.00
+  cross-section: 4.665  # 43.95 * 0.3258^2 (LHCPhysics 13.6 TeV NLO+NNLL)
   group: GSingleT
   yields-group: '5Single Top'
   order: 17
 
-'process_0812_v6/muon/v12_2022_postprocess/hist_TWminusto4Q.root':
-  scale: 0.04669710603632244
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022_postprocess/hist_TWminusto4Q.root':
+  scale: 0.04641840469412653
   type: mc
   pretty-name: 'SingleTbartW'
-  cross-section: 16.00
+  cross-section: 19.977  # 43.95 * 0.6742^2 (LHCPhysics 13.6 TeV NLO+NNLL)
   group: GSingleT
   yields-group: '5Single Top'
   order: 18
 
-'process_0812_v6/muon/v12_2022_postprocess/hist_TWminustoLNu2Q.root':
-  scale: 0.04669710603632244
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022_postprocess/hist_TWminustoLNu2Q.root':
+  scale: 0.04641840469412653
   type: mc
   pretty-name: 'SingleTbartW'
-  cross-section: 16.00
+  cross-section: 19.308  # 43.95 * 2 * 0.3258 * 0.6742 (LHCPhysics 13.6 TeV NLO+NNLL)
   group: GSingleT
   yields-group: '5Single Top'
   order: 19
 
-'process_0812_v6/muon/v12_2022_postprocess/hist_TbarWplusto2L2Nu.root':
-  scale: 0.04669710603632244
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022_postprocess/hist_TbarWplusto2L2Nu.root':
+  scale: 0.04641840469412653
   type: mc
   pretty-name: 'SingleTbartW'
-  cross-section: 4.01
+  cross-section: 4.665  # 43.95 * 0.3258^2 (LHCPhysics 13.6 TeV NLO+NNLL)
   group: GSingleT
   yields-group: '5Single Top'
   order: 20
 
-'process_0812_v6/muon/v12_2022_postprocess/hist_TbarWplusto4Q.root':
-  scale: 0.04669710603632244
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022_postprocess/hist_TbarWplusto4Q.root':
+  scale: 0.04641840469412653
   type: mc
   pretty-name: 'SingleTbartW'
-  cross-section: 16.02
+  cross-section: 19.977  # 43.95 * 0.6742^2 (LHCPhysics 13.6 TeV NLO+NNLL)
   group: GSingleT
   yields-group: '5Single Top'
   order: 21
 
-'process_0812_v6/muon/v12_2022_postprocess/hist_TbarWplustoLNu2Q.root':
-  scale: 0.04669710603632244
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022_postprocess/hist_TbarWplustoLNu2Q.root':
+  scale: 0.04641840469412653
   type: mc
   pretty-name: 'SingleTbartW'
-  cross-section: 16.02
+  cross-section: 19.308  # 43.95 * 2 * 0.3258 * 0.6742 (LHCPhysics 13.6 TeV NLO+NNLL)
   group: GSingleT
   yields-group: '5Single Top'
   order: 22
 
-'process_0812_v6/muon/v12_2022_postprocess/hist_TTWtoQQ.root':
-  scale: 0.04669710603632244
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022_postprocess/hist_TTWtoQQ.root':
+  scale: 0.04641840469412653
   type: mc
   pretty-name: 'TTWtoQQ'
   cross-section: 0.4678
@@ -183,8 +183,8 @@
   yields-group: '7tt+X'
   order: 23
 
-'process_0812_v6/muon/v12_2022_postprocess/hist_TTZtoQQ.root':
-  scale: 0.04669710603632244
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022_postprocess/hist_TTZtoQQ.root':
+  scale: 0.04641840469412653
   type: mc
   pretty-name: 'TTZtoQQ'
   cross-section: 0.6603
@@ -192,26 +192,26 @@
   yields-group: '7tt+X'
   order: 24
 
-'process_0812_v6/muon/v12_2022_postprocess/hist_TTHto2B.root':
-  scale: 0.04669710603632244
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022_postprocess/hist_TTHto2B.root':
+  scale: 0.04641840469412653
   type: mc
   pretty-name: 'TTHto2B'
-  cross-section: 0.5742
+  cross-section: 0.3344  # 0.5742 * 0.5824 (BR H->bb)
   group: GttV
   yields-group: '7tt+X'
   order: 25
 
-'process_0812_v6/muon/v12_2022_postprocess/hist_TTHtoNon2B.root':
-  scale: 0.04669710603632244
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022_postprocess/hist_TTHtoNon2B.root':
+  scale: 0.04641840469412653
   type: mc
   pretty-name: 'TTHtoNon2B'
-  cross-section: 0.5742
+  cross-section: 0.2398  # 0.5742 * 0.4176 (BR H->non-bb)
   group: GttV
   yields-group: '7tt+X'
   order: 26
 
-'process_0812_v6/muon/v12_2022_postprocess/hist_WtoLNu-2Jets_0J.root':
-  scale: 0.04669710603632244
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022_postprocess/hist_WtoLNu-2Jets_0J.root':
+  scale: 0.04641840469412653
   type: mc
   pretty-name: 'WtoLNu_2Jets'
   cross-section: 55760
@@ -219,8 +219,8 @@
   yields-group: '6W+Jets'
   order: 27
 
-'process_0812_v6/muon/v12_2022_postprocess/hist_WtoLNu-2Jets_1J.root':
-  scale: 0.04669710603632244
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022_postprocess/hist_WtoLNu-2Jets_1J.root':
+  scale: 0.04641840469412653
   type: mc
   pretty-name: 'WtoLNu_2Jets'
   cross-section: 9529
@@ -228,8 +228,8 @@
   yields-group: '6W+Jets'
   order: 28
 
-'process_0812_v6/muon/v12_2022_postprocess/hist_WtoLNu-2Jets_2J.root':
-  scale: 0.04669710603632244
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022_postprocess/hist_WtoLNu-2Jets_2J.root':
+  scale: 0.04641840469412653
   type: mc
   pretty-name: 'WtoLNu_2Jets'
   cross-section: 3532
@@ -237,8 +237,8 @@
   yields-group: '6W+Jets'
   order: 29
 
-'process_0812_v6/muon/v12_2022_postprocess/hist_WW.root':
-  scale: 0.04669710603632244
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022_postprocess/hist_WW.root':
+  scale: 0.04641840469412653
   type: mc
   pretty-name: 'WW'
   cross-section: 80.23
@@ -246,8 +246,8 @@
   yields-group: '8VV'
   order: 26
 
-'process_0812_v6/muon/v12_2022_postprocess/hist_WZ.root':
-  scale: 0.04669710603632244
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022_postprocess/hist_WZ.root':
+  scale: 0.04641840469412653
   type: mc
   pretty-name: 'WZ'
   cross-section: 29.1
@@ -255,8 +255,8 @@
   yields-group: '8VV'
   order: 27
 
-'process_0812_v6/muon/v12_2022_postprocess/hist_ZZ.root':
-  scale: 0.04669710603632244
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022_postprocess/hist_ZZ.root':
+  scale: 0.04641840469412653
   type: mc
   pretty-name: 'ZZ'
   cross-section: 13.15
@@ -264,8 +264,8 @@
   yields-group: '8VV'
   order: 28
 
-'process_0812_v6/muon/v12_2022_postprocess/hist_QCD_Pt20To30_MuEnriched.root':
-  scale: 0.04669710603632244
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022_postprocess/hist_QCD_Pt20To30_MuEnriched.root':
+  scale: 0.04641840469412653
   type: mc
   pretty-name: 'QCD'
   cross-section: 2679000.0
@@ -273,8 +273,8 @@
   yields-group: '9QCD'
   order: 35
 
-'process_0812_v6/muon/v12_2022_postprocess/hist_QCD_Pt30To50_MuEnriched.root':
-  scale: 0.04669710603632244
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022_postprocess/hist_QCD_Pt30To50_MuEnriched.root':
+  scale: 0.04641840469412653
   type: mc
   pretty-name: 'QCD'
   cross-section: 1497000.0
@@ -282,8 +282,8 @@
   yields-group: '9QCD'
   order: 36
 
-'process_0812_v6/muon/v12_2022_postprocess/hist_QCD_Pt50To80_MuEnriched.root':
-  scale: 0.04669710603632244
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022_postprocess/hist_QCD_Pt50To80_MuEnriched.root':
+  scale: 0.04641840469412653
   type: mc
   pretty-name: 'QCD'
   cross-section: 409500.0
@@ -291,8 +291,8 @@
   yields-group: '9QCD'
   order: 37
 
-'process_0812_v6/muon/v12_2022_postprocess/hist_QCD_Pt80To120_MuEnriched.root':
-  scale: 0.04669710603632244
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022_postprocess/hist_QCD_Pt80To120_MuEnriched.root':
+  scale: 0.04641840469412653
   type: mc
   pretty-name: 'QCD'
   cross-section: 95130.0
@@ -300,8 +300,8 @@
   yields-group: '9QCD'
   order: 38
 
-'process_0812_v6/muon/v12_2022_postprocess/hist_QCD_Pt120To170_MuEnriched.root':
-  scale: 0.04669710603632244
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022_postprocess/hist_QCD_Pt120To170_MuEnriched.root':
+  scale: 0.04641840469412653
   type: mc
   pretty-name: 'QCD'
   cross-section: 22980.0
@@ -309,8 +309,8 @@
   yields-group: '9QCD'
   order: 39
 
-'process_0812_v6/muon/v12_2022_postprocess/hist_QCD_Pt170To300_MuEnriched.root':
-  scale: 0.04669710603632244
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022_postprocess/hist_QCD_Pt170To300_MuEnriched.root':
+  scale: 0.04641840469412653
   type: mc
   pretty-name: 'QCD'
   cross-section: 7763
@@ -318,8 +318,8 @@
   yields-group: '9QCD'
   order: 40
 
-'process_0812_v6/muon/v12_2022_postprocess/hist_QCD_Pt300To470_MuEnriched.root':
-  scale: 0.04669710603632244
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022_postprocess/hist_QCD_Pt300To470_MuEnriched.root':
+  scale: 0.04641840469412653
   type: mc
   pretty-name: 'QCD'
   cross-section: 699.1
@@ -327,8 +327,8 @@
   yields-group: '9QCD'
   order: 41
 
-'process_0812_v6/muon/v12_2022_postprocess/hist_QCD_Pt470To600_MuEnriched.root':
-  scale: 0.04669710603632244
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022_postprocess/hist_QCD_Pt470To600_MuEnriched.root':
+  scale: 0.04641840469412653
   type: mc
   pretty-name: 'QCD'
   cross-section: 68.24
@@ -336,8 +336,8 @@
   yields-group: '9QCD'
   order: 42
 
-'process_0812_v6/muon/v12_2022_postprocess/hist_QCD_Pt600To800_MuEnriched.root':
-  scale: 0.04669710603632244
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022_postprocess/hist_QCD_Pt600To800_MuEnriched.root':
+  scale: 0.04641840469412653
   type: mc
   pretty-name: 'QCD'
   cross-section: 21.37
@@ -345,8 +345,8 @@
   yields-group: '9QCD'
   order: 43
 
-'process_0812_v6/muon/v12_2022_postprocess/hist_QCD_Pt800To1000_MuEnriched.root':
-  scale: 0.04669710603632244
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022_postprocess/hist_QCD_Pt800To1000_MuEnriched.root':
+  scale: 0.04641840469412653
   type: mc
   pretty-name: 'QCD'
   cross-section: 3.913
@@ -354,48 +354,49 @@
   yields-group: '9QCD'
   order: 44
 
-'process_0812_v6/muon/v12_2022_postprocess/hist_QCD_Pt1000_MuEnriched.root':
-  scale: 0.04669710603632244
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022_postprocess/hist_QCD_Pt1000_MuEnriched.root':
+  scale: 0.04641840469412653
   type: mc
   pretty-name: 'QCD'
   cross-section: 1.323
   group: GQCD
   yields-group: '9QCD'
   order: 45
-'process_0812_v6/muon/v12_2022EE_postprocess/hist_Muon.root':
+
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022EE_postprocess/hist_Muon.root':
   type: data
   pretty-name: 'Data'
   group: GData
 
-'process_0812_v6/muon/v12_2022EE_postprocess/hist_TTtoLNu2Q.root':
-  scale: 0.15606876886734766
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022EE_postprocess/hist_TTtoLNu2Q.root':
+  scale: 0.154999128565619
   type: mc
   pretty-name: 'TTtoLNu2Q'
-  cross-section: 405.75
+  cross-section: 405.75  # 923.6 * 2 * 0.3258 * 0.6742 (13.6 TeV NNLO+NNLL)
   group: Gttlj
   yields-group: '2\ttbar LJ'
   order: 6
 
-'process_0812_v6/muon/v12_2022EE_postprocess/hist_TTto2L2Nu.root':
-  scale: 0.15606876886734766
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022EE_postprocess/hist_TTto2L2Nu.root':
+  scale: 0.154999128565619
   type: mc
   pretty-name: 'TTTo2L2Nu'
-  cross-section: 98.04
+  cross-section: 98.04  # 923.6 * 0.3258^2 (13.6 TeV NNLO+NNLL)
   group: Gttll
   yields-group: '1\ttbar LL'
   order: 7
 
-'process_0812_v6/muon/v12_2022EE_postprocess/hist_TTto4Q.root':
-  scale: 0.15606876886734766
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022EE_postprocess/hist_TTto4Q.root':
+  scale: 0.154999128565619
   type: mc
   pretty-name: 'TTto4Q'
-  cross-section: 419.82
+  cross-section: 419.82  # 923.6 * 0.6742^2 (13.6 TeV NNLO+NNLL)
   group: Gttjj
   yields-group: '3\ttbar Had'
   order: 8
 
-'process_0812_v6/muon/v12_2022EE_postprocess/hist_DYto2L-2Jets_MLL-10to50.root':
-  scale: 0.15606876886734766
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022EE_postprocess/hist_DYto2L-2Jets_MLL-10to50.root':
+  scale: 0.154999128565619
   type: mc
   pretty-name: 'DYJets'
   cross-section: 20950.0
@@ -403,8 +404,8 @@
   yields-group: '4Z+Jets'
   order: 29
 
-'process_0812_v6/muon/v12_2022EE_postprocess/hist_DYto2L-2Jets_MLL-50.root':
-  scale: 0.15606876886734766
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022EE_postprocess/hist_DYto2L-2Jets_MLL-50.root':
+  scale: 0.154999128565619
   type: mc
   pretty-name: 'DYJets'
   cross-section: 6688.0
@@ -412,116 +413,116 @@
   yields-group: '4Z+Jets'
   order: 30
 
-'process_0812_v6/muon/v12_2022EE_postprocess/hist_TBbar_s-channel.root':
-  scale: 0.15606876886734766
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022EE_postprocess/hist_TBbar_s-channel.root':
+  scale: 0.154999128565619
   type: mc
   pretty-name: 'SingleTops'
-  cross-section: 2.278
+  cross-section: 2.360  # 7.244 * 0.3258 (LHCPhysics 13.6 TeV NNLO)
   group: GSingleT
   yields-group: '5Single Top'
   order: 9
 
-'process_0812_v6/muon/v12_2022EE_postprocess/hist_TbarB_s-channel.root':
-  scale: 0.15606876886734766
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022EE_postprocess/hist_TbarB_s-channel.root':
+  scale: 0.154999128565619
   type: mc
   pretty-name: 'SingleTops'
-  cross-section: 1.43
+  cross-section: 1.477  # 4.534 * 0.3258 (LHCPhysics 13.6 TeV NNLO)
   group: GSingleT
   yields-group: '5Single Top'
   order: 10
 
-'process_0812_v6/muon/v12_2022EE_postprocess/hist_TQbarto2Q-t-channel.root':
-  scale: 0.15606876886734766
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022EE_postprocess/hist_TQbarto2Q-t-channel.root':
+  scale: 0.154999128565619
   type: mc
   pretty-name: 'SingleTopt'
-  cross-section: 87.75
+  cross-section: 97.76  # 145.0 * 0.6742 (LHCPhysics 13.6 TeV NNLO)
   group: GSingleT
   yields-group: '5Single Top'
   order: 13
 
-'process_0812_v6/muon/v12_2022EE_postprocess/hist_TQbartoLNu-t-channel.root':
-  scale: 0.15606876886734766
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022EE_postprocess/hist_TQbartoLNu-t-channel.root':
+  scale: 0.154999128565619
   type: mc
   pretty-name: 'SingleTopt'
-  cross-section: 42.25
+  cross-section: 47.24  # 145.0 * 0.3258 (LHCPhysics 13.6 TeV NNLO)
   group: GSingleT
   yields-group: '5Single Top'
   order: 14
 
-'process_0812_v6/muon/v12_2022EE_postprocess/hist_TbarQto2Q-t-channel.root':
-  scale: 0.15606876886734766
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022EE_postprocess/hist_TbarQto2Q-t-channel.root':
+  scale: 0.154999128565619
   type: mc
   pretty-name: 'SingleTbart'
-  cross-section: 53.028
+  cross-section: 58.79  # 87.2 * 0.6742 (LHCPhysics 13.6 TeV NNLO)
   group: GSingleT
   yields-group: '5Single Top'
   order: 15
 
-'process_0812_v6/muon/v12_2022EE_postprocess/hist_TbarQtoLNu-t-channel.root':
-  scale: 0.15606876886734766
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022EE_postprocess/hist_TbarQtoLNu-t-channel.root':
+  scale: 0.154999128565619
   type: mc
   pretty-name: 'SingleTbart'
-  cross-section: 25.532
+  cross-section: 28.41  # 87.2 * 0.3258 (LHCPhysics 13.6 TeV NNLO)
   group: GSingleT
   yields-group: '5Single Top'
   order: 16
 
-'process_0812_v6/muon/v12_2022EE_postprocess/hist_TWminusto2L2Nu.root':
-  scale: 0.15606876886734766
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022EE_postprocess/hist_TWminusto2L2Nu.root':
+  scale: 0.154999128565619
   type: mc
   pretty-name: 'SingleTbartW'
-  cross-section: 4.00
+  cross-section: 4.665  # 43.95 * 0.3258^2 (LHCPhysics 13.6 TeV NLO+NNLL)
   group: GSingleT
   yields-group: '5Single Top'
   order: 17
 
-'process_0812_v6/muon/v12_2022EE_postprocess/hist_TWminusto4Q.root':
-  scale: 0.15606876886734766
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022EE_postprocess/hist_TWminusto4Q.root':
+  scale: 0.154999128565619
   type: mc
   pretty-name: 'SingleTbartW'
-  cross-section: 16.00
+  cross-section: 19.977  # 43.95 * 0.6742^2 (LHCPhysics 13.6 TeV NLO+NNLL)
   group: GSingleT
   yields-group: '5Single Top'
   order: 18
 
-'process_0812_v6/muon/v12_2022EE_postprocess/hist_TWminustoLNu2Q.root':
-  scale: 0.15606876886734766
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022EE_postprocess/hist_TWminustoLNu2Q.root':
+  scale: 0.154999128565619
   type: mc
   pretty-name: 'SingleTbartW'
-  cross-section: 16.00
+  cross-section: 19.308  # 43.95 * 2 * 0.3258 * 0.6742 (LHCPhysics 13.6 TeV NLO+NNLL)
   group: GSingleT
   yields-group: '5Single Top'
   order: 19
 
-'process_0812_v6/muon/v12_2022EE_postprocess/hist_TbarWplusto2L2Nu.root':
-  scale: 0.15606876886734766
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022EE_postprocess/hist_TbarWplusto2L2Nu.root':
+  scale: 0.154999128565619
   type: mc
   pretty-name: 'SingleTbartW'
-  cross-section: 4.01
+  cross-section: 4.665  # 43.95 * 0.3258^2 (LHCPhysics 13.6 TeV NLO+NNLL)
   group: GSingleT
   yields-group: '5Single Top'
   order: 20
 
-'process_0812_v6/muon/v12_2022EE_postprocess/hist_TbarWplusto4Q.root':
-  scale: 0.15606876886734766
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022EE_postprocess/hist_TbarWplusto4Q.root':
+  scale: 0.154999128565619
   type: mc
   pretty-name: 'SingleTbartW'
-  cross-section: 16.02
+  cross-section: 19.977  # 43.95 * 0.6742^2 (LHCPhysics 13.6 TeV NLO+NNLL)
   group: GSingleT
   yields-group: '5Single Top'
   order: 21
 
-'process_0812_v6/muon/v12_2022EE_postprocess/hist_TbarWplustoLNu2Q.root':
-  scale: 0.15606876886734766
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022EE_postprocess/hist_TbarWplustoLNu2Q.root':
+  scale: 0.154999128565619
   type: mc
   pretty-name: 'SingleTbartW'
-  cross-section: 16.02
+  cross-section: 19.308  # 43.95 * 2 * 0.3258 * 0.6742 (LHCPhysics 13.6 TeV NLO+NNLL)
   group: GSingleT
   yields-group: '5Single Top'
   order: 22
 
-'process_0812_v6/muon/v12_2022EE_postprocess/hist_TTWtoQQ.root':
-  scale: 0.15606876886734766
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022EE_postprocess/hist_TTWtoQQ.root':
+  scale: 0.154999128565619
   type: mc
   pretty-name: 'TTWtoQQ'
   cross-section: 0.4678
@@ -529,8 +530,8 @@
   yields-group: '7tt+X'
   order: 23
 
-'process_0812_v6/muon/v12_2022EE_postprocess/hist_TTZtoQQ.root':
-  scale: 0.15606876886734766
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022EE_postprocess/hist_TTZtoQQ.root':
+  scale: 0.154999128565619
   type: mc
   pretty-name: 'TTZtoQQ'
   cross-section: 0.6603
@@ -538,26 +539,26 @@
   yields-group: '7tt+X'
   order: 24
 
-'process_0812_v6/muon/v12_2022EE_postprocess/hist_TTHto2B.root':
-  scale: 0.15606876886734766
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022EE_postprocess/hist_TTHto2B.root':
+  scale: 0.154999128565619
   type: mc
   pretty-name: 'TTHto2B'
-  cross-section: 0.5742
+  cross-section: 0.3344  # 0.5742 * 0.5824 (BR H->bb)
   group: GttV
   yields-group: '7tt+X'
   order: 25
 
-'process_0812_v6/muon/v12_2022EE_postprocess/hist_TTHtoNon2B.root':
-  scale: 0.15606876886734766
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022EE_postprocess/hist_TTHtoNon2B.root':
+  scale: 0.154999128565619
   type: mc
   pretty-name: 'TTHtoNon2B'
-  cross-section: 0.5742
+  cross-section: 0.2398  # 0.5742 * 0.4176 (BR H->non-bb)
   group: GttV
   yields-group: '7tt+X'
   order: 26
 
-'process_0812_v6/muon/v12_2022EE_postprocess/hist_WtoLNu-2Jets_0J.root':
-  scale: 0.15606876886734766
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022EE_postprocess/hist_WtoLNu-2Jets_0J.root':
+  scale: 0.154999128565619
   type: mc
   pretty-name: 'WtoLNu_2Jets'
   cross-section: 55760
@@ -565,8 +566,8 @@
   yields-group: '6W+Jets'
   order: 27
 
-'process_0812_v6/muon/v12_2022EE_postprocess/hist_WtoLNu-2Jets_1J.root':
-  scale: 0.15606876886734766
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022EE_postprocess/hist_WtoLNu-2Jets_1J.root':
+  scale: 0.154999128565619
   type: mc
   pretty-name: 'WtoLNu_2Jets'
   cross-section: 9529
@@ -574,8 +575,8 @@
   yields-group: '6W+Jets'
   order: 28
 
-'process_0812_v6/muon/v12_2022EE_postprocess/hist_WtoLNu-2Jets_2J.root':
-  scale: 0.15606876886734766
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022EE_postprocess/hist_WtoLNu-2Jets_2J.root':
+  scale: 0.154999128565619
   type: mc
   pretty-name: 'WtoLNu_2Jets'
   cross-section: 3532
@@ -583,8 +584,8 @@
   yields-group: '6W+Jets'
   order: 29
 
-'process_0812_v6/muon/v12_2022EE_postprocess/hist_WW.root':
-  scale: 0.15606876886734766
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022EE_postprocess/hist_WW.root':
+  scale: 0.154999128565619
   type: mc
   pretty-name: 'WW'
   cross-section: 80.23
@@ -592,8 +593,8 @@
   yields-group: '8VV'
   order: 26
 
-'process_0812_v6/muon/v12_2022EE_postprocess/hist_WZ.root':
-  scale: 0.15606876886734766
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022EE_postprocess/hist_WZ.root':
+  scale: 0.154999128565619
   type: mc
   pretty-name: 'WZ'
   cross-section: 29.1
@@ -601,8 +602,8 @@
   yields-group: '8VV'
   order: 27
 
-'process_0812_v6/muon/v12_2022EE_postprocess/hist_ZZ.root':
-  scale: 0.15606876886734766
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022EE_postprocess/hist_ZZ.root':
+  scale: 0.154999128565619
   type: mc
   pretty-name: 'ZZ'
   cross-section: 13.15
@@ -610,8 +611,17 @@
   yields-group: '8VV'
   order: 28
 
-'process_0812_v6/muon/v12_2022EE_postprocess/hist_QCD_Pt20To30_MuEnriched.root':
-  scale: 0.15606876886734766
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022EE_postprocess/hist_QCD_Pt15To20_MuEnriched.root':
+  scale: 0.154999128565619
+  type: mc
+  pretty-name: 'QCD'
+  cross-section: 2982000.0
+  group: GQCD
+  yields-group: '9QCD'
+  order: 34
+
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022EE_postprocess/hist_QCD_Pt20To30_MuEnriched.root':
+  scale: 0.154999128565619
   type: mc
   pretty-name: 'QCD'
   cross-section: 2679000.0
@@ -619,8 +629,8 @@
   yields-group: '9QCD'
   order: 35
 
-'process_0812_v6/muon/v12_2022EE_postprocess/hist_QCD_Pt30To50_MuEnriched.root':
-  scale: 0.15606876886734766
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022EE_postprocess/hist_QCD_Pt30To50_MuEnriched.root':
+  scale: 0.154999128565619
   type: mc
   pretty-name: 'QCD'
   cross-section: 1497000.0
@@ -628,8 +638,8 @@
   yields-group: '9QCD'
   order: 36
 
-'process_0812_v6/muon/v12_2022EE_postprocess/hist_QCD_Pt50To80_MuEnriched.root':
-  scale: 0.15606876886734766
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022EE_postprocess/hist_QCD_Pt50To80_MuEnriched.root':
+  scale: 0.154999128565619
   type: mc
   pretty-name: 'QCD'
   cross-section: 409500.0
@@ -637,8 +647,8 @@
   yields-group: '9QCD'
   order: 37
 
-'process_0812_v6/muon/v12_2022EE_postprocess/hist_QCD_Pt80To120_MuEnriched.root':
-  scale: 0.15606876886734766
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022EE_postprocess/hist_QCD_Pt80To120_MuEnriched.root':
+  scale: 0.154999128565619
   type: mc
   pretty-name: 'QCD'
   cross-section: 95130.0
@@ -646,8 +656,8 @@
   yields-group: '9QCD'
   order: 38
 
-'process_0812_v6/muon/v12_2022EE_postprocess/hist_QCD_Pt120To170_MuEnriched.root':
-  scale: 0.15606876886734766
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022EE_postprocess/hist_QCD_Pt120To170_MuEnriched.root':
+  scale: 0.154999128565619
   type: mc
   pretty-name: 'QCD'
   cross-section: 22980.0
@@ -655,8 +665,8 @@
   yields-group: '9QCD'
   order: 39
 
-'process_0812_v6/muon/v12_2022EE_postprocess/hist_QCD_Pt170To300_MuEnriched.root':
-  scale: 0.15606876886734766
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022EE_postprocess/hist_QCD_Pt170To300_MuEnriched.root':
+  scale: 0.154999128565619
   type: mc
   pretty-name: 'QCD'
   cross-section: 7763
@@ -664,8 +674,8 @@
   yields-group: '9QCD'
   order: 40
 
-'process_0812_v6/muon/v12_2022EE_postprocess/hist_QCD_Pt300To470_MuEnriched.root':
-  scale: 0.15606876886734766
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022EE_postprocess/hist_QCD_Pt300To470_MuEnriched.root':
+  scale: 0.154999128565619
   type: mc
   pretty-name: 'QCD'
   cross-section: 699.1
@@ -673,8 +683,8 @@
   yields-group: '9QCD'
   order: 41
 
-'process_0812_v6/muon/v12_2022EE_postprocess/hist_QCD_Pt470To600_MuEnriched.root':
-  scale: 0.15606876886734766
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022EE_postprocess/hist_QCD_Pt470To600_MuEnriched.root':
+  scale: 0.154999128565619
   type: mc
   pretty-name: 'QCD'
   cross-section: 68.24
@@ -682,8 +692,8 @@
   yields-group: '9QCD'
   order: 42
 
-'process_0812_v6/muon/v12_2022EE_postprocess/hist_QCD_Pt600To800_MuEnriched.root':
-  scale: 0.15606876886734766
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022EE_postprocess/hist_QCD_Pt600To800_MuEnriched.root':
+  scale: 0.154999128565619
   type: mc
   pretty-name: 'QCD'
   cross-section: 21.37
@@ -691,8 +701,8 @@
   yields-group: '9QCD'
   order: 43
 
-'process_0812_v6/muon/v12_2022EE_postprocess/hist_QCD_Pt800To1000_MuEnriched.root':
-  scale: 0.15606876886734766
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022EE_postprocess/hist_QCD_Pt800To1000_MuEnriched.root':
+  scale: 0.154999128565619
   type: mc
   pretty-name: 'QCD'
   cross-section: 3.913
@@ -700,48 +710,49 @@
   yields-group: '9QCD'
   order: 44
 
-'process_0812_v6/muon/v12_2022EE_postprocess/hist_QCD_Pt1000_MuEnriched.root':
-  scale: 0.15606876886734766
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2022EE_postprocess/hist_QCD_Pt1000_MuEnriched.root':
+  scale: 0.154999128565619
   type: mc
   pretty-name: 'QCD'
   cross-section: 1.323
   group: GQCD
   yields-group: '9QCD'
   order: 45
-'process_0812_v6/muon/v12_2023_postprocess/hist_Muon.root':
+
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023_postprocess/hist_Muon.root':
   type: data
   pretty-name: 'Data'
   group: GData
 
-'process_0812_v6/muon/v12_2023_postprocess/hist_TTtoLNu2Q.root':
-  scale: 0.10412113488175048
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023_postprocess/hist_TTtoLNu2Q.root':
+  scale: 0.10433974321733573
   type: mc
   pretty-name: 'TTtoLNu2Q'
-  cross-section: 405.75
+  cross-section: 405.75  # 923.6 * 2 * 0.3258 * 0.6742 (13.6 TeV NNLO+NNLL)
   group: Gttlj
   yields-group: '2\ttbar LJ'
   order: 6
 
-'process_0812_v6/muon/v12_2023_postprocess/hist_TTto2L2Nu.root':
-  scale: 0.10412113488175048
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023_postprocess/hist_TTto2L2Nu.root':
+  scale: 0.10433974321733573
   type: mc
   pretty-name: 'TTTo2L2Nu'
-  cross-section: 98.04
+  cross-section: 98.04  # 923.6 * 0.3258^2 (13.6 TeV NNLO+NNLL)
   group: Gttll
   yields-group: '1\ttbar LL'
   order: 7
 
-'process_0812_v6/muon/v12_2023_postprocess/hist_TTto4Q.root':
-  scale: 0.10412113488175048
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023_postprocess/hist_TTto4Q.root':
+  scale: 0.10433974321733573
   type: mc
   pretty-name: 'TTto4Q'
-  cross-section: 419.82
+  cross-section: 419.82  # 923.6 * 0.6742^2 (13.6 TeV NNLO+NNLL)
   group: Gttjj
   yields-group: '3\ttbar Had'
   order: 8
 
-'process_0812_v6/muon/v12_2023_postprocess/hist_DYto2L-2Jets_MLL-10to50.root':
-  scale: 0.10412113488175048
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023_postprocess/hist_DYto2L-2Jets_MLL-10to50.root':
+  scale: 0.10433974321733573
   type: mc
   pretty-name: 'DYJets'
   cross-section: 20950.0
@@ -749,8 +760,8 @@
   yields-group: '4Z+Jets'
   order: 29
 
-'process_0812_v6/muon/v12_2023_postprocess/hist_DYto2L-2Jets_MLL-50.root':
-  scale: 0.10412113488175048
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023_postprocess/hist_DYto2L-2Jets_MLL-50.root':
+  scale: 0.10433974321733573
   type: mc
   pretty-name: 'DYJets'
   cross-section: 6688.0
@@ -758,116 +769,116 @@
   yields-group: '4Z+Jets'
   order: 30
 
-'process_0812_v6/muon/v12_2023_postprocess/hist_TBbar_s-channel.root':
-  scale: 0.10412113488175048
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023_postprocess/hist_TBbar_s-channel.root':
+  scale: 0.10433974321733573
   type: mc
   pretty-name: 'SingleTops'
-  cross-section: 2.278
+  cross-section: 2.360  # 7.244 * 0.3258 (LHCPhysics 13.6 TeV NNLO)
   group: GSingleT
   yields-group: '5Single Top'
   order: 9
 
-'process_0812_v6/muon/v12_2023_postprocess/hist_TbarB_s-channel.root':
-  scale: 0.10412113488175048
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023_postprocess/hist_TbarB_s-channel.root':
+  scale: 0.10433974321733573
   type: mc
   pretty-name: 'SingleTops'
-  cross-section: 1.43
+  cross-section: 1.477  # 4.534 * 0.3258 (LHCPhysics 13.6 TeV NNLO)
   group: GSingleT
   yields-group: '5Single Top'
   order: 10
 
-'process_0812_v6/muon/v12_2023_postprocess/hist_TQbarto2Q-t-channel.root':
-  scale: 0.10412113488175048
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023_postprocess/hist_TQbarto2Q-t-channel.root':
+  scale: 0.10433974321733573
   type: mc
   pretty-name: 'SingleTopt'
-  cross-section: 87.75
+  cross-section: 97.76  # 145.0 * 0.6742 (LHCPhysics 13.6 TeV NNLO)
   group: GSingleT
   yields-group: '5Single Top'
   order: 13
 
-'process_0812_v6/muon/v12_2023_postprocess/hist_TQbartoLNu-t-channel.root':
-  scale: 0.10412113488175048
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023_postprocess/hist_TQbartoLNu-t-channel.root':
+  scale: 0.10433974321733573
   type: mc
   pretty-name: 'SingleTopt'
-  cross-section: 42.25
+  cross-section: 47.24  # 145.0 * 0.3258 (LHCPhysics 13.6 TeV NNLO)
   group: GSingleT
   yields-group: '5Single Top'
   order: 14
 
-'process_0812_v6/muon/v12_2023_postprocess/hist_TbarQto2Q-t-channel.root':
-  scale: 0.10412113488175048
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023_postprocess/hist_TbarQto2Q-t-channel.root':
+  scale: 0.10433974321733573
   type: mc
   pretty-name: 'SingleTbart'
-  cross-section: 53.028
+  cross-section: 58.79  # 87.2 * 0.6742 (LHCPhysics 13.6 TeV NNLO)
   group: GSingleT
   yields-group: '5Single Top'
   order: 15
 
-'process_0812_v6/muon/v12_2023_postprocess/hist_TbarQtoLNu-t-channel.root':
-  scale: 0.10412113488175048
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023_postprocess/hist_TbarQtoLNu-t-channel.root':
+  scale: 0.10433974321733573
   type: mc
   pretty-name: 'SingleTbart'
-  cross-section: 25.532
+  cross-section: 28.41  # 87.2 * 0.3258 (LHCPhysics 13.6 TeV NNLO)
   group: GSingleT
   yields-group: '5Single Top'
   order: 16
 
-'process_0812_v6/muon/v12_2023_postprocess/hist_TWminusto2L2Nu.root':
-  scale: 0.10412113488175048
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023_postprocess/hist_TWminusto2L2Nu.root':
+  scale: 0.10433974321733573
   type: mc
   pretty-name: 'SingleTbartW'
-  cross-section: 4.00
+  cross-section: 4.665  # 43.95 * 0.3258^2 (LHCPhysics 13.6 TeV NLO+NNLL)
   group: GSingleT
   yields-group: '5Single Top'
   order: 17
 
-'process_0812_v6/muon/v12_2023_postprocess/hist_TWminusto4Q.root':
-  scale: 0.10412113488175048
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023_postprocess/hist_TWminusto4Q.root':
+  scale: 0.10433974321733573
   type: mc
   pretty-name: 'SingleTbartW'
-  cross-section: 16.00
+  cross-section: 19.977  # 43.95 * 0.6742^2 (LHCPhysics 13.6 TeV NLO+NNLL)
   group: GSingleT
   yields-group: '5Single Top'
   order: 18
 
-'process_0812_v6/muon/v12_2023_postprocess/hist_TWminustoLNu2Q.root':
-  scale: 0.10412113488175048
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023_postprocess/hist_TWminustoLNu2Q.root':
+  scale: 0.10433974321733573
   type: mc
   pretty-name: 'SingleTbartW'
-  cross-section: 16.00
+  cross-section: 19.308  # 43.95 * 2 * 0.3258 * 0.6742 (LHCPhysics 13.6 TeV NLO+NNLL)
   group: GSingleT
   yields-group: '5Single Top'
   order: 19
 
-'process_0812_v6/muon/v12_2023_postprocess/hist_TbarWplusto2L2Nu.root':
-  scale: 0.10412113488175048
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023_postprocess/hist_TbarWplusto2L2Nu.root':
+  scale: 0.10433974321733573
   type: mc
   pretty-name: 'SingleTbartW'
-  cross-section: 4.01
+  cross-section: 4.665  # 43.95 * 0.3258^2 (LHCPhysics 13.6 TeV NLO+NNLL)
   group: GSingleT
   yields-group: '5Single Top'
   order: 20
 
-'process_0812_v6/muon/v12_2023_postprocess/hist_TbarWplusto4Q.root':
-  scale: 0.10412113488175048
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023_postprocess/hist_TbarWplusto4Q.root':
+  scale: 0.10433974321733573
   type: mc
   pretty-name: 'SingleTbartW'
-  cross-section: 16.02
+  cross-section: 19.977  # 43.95 * 0.6742^2 (LHCPhysics 13.6 TeV NLO+NNLL)
   group: GSingleT
   yields-group: '5Single Top'
   order: 21
 
-'process_0812_v6/muon/v12_2023_postprocess/hist_TbarWplustoLNu2Q.root':
-  scale: 0.10412113488175048
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023_postprocess/hist_TbarWplustoLNu2Q.root':
+  scale: 0.10433974321733573
   type: mc
   pretty-name: 'SingleTbartW'
-  cross-section: 16.02
+  cross-section: 19.308  # 43.95 * 2 * 0.3258 * 0.6742 (LHCPhysics 13.6 TeV NLO+NNLL)
   group: GSingleT
   yields-group: '5Single Top'
   order: 22
 
-'process_0812_v6/muon/v12_2023_postprocess/hist_TTWtoQQ.root':
-  scale: 0.10412113488175048
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023_postprocess/hist_TTWtoQQ.root':
+  scale: 0.10433974321733573
   type: mc
   pretty-name: 'TTWtoQQ'
   cross-section: 0.4678
@@ -875,8 +886,8 @@
   yields-group: '7tt+X'
   order: 23
 
-'process_0812_v6/muon/v12_2023_postprocess/hist_TTZtoQQ.root':
-  scale: 0.10412113488175048
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023_postprocess/hist_TTZtoQQ.root':
+  scale: 0.10433974321733573
   type: mc
   pretty-name: 'TTZtoQQ'
   cross-section: 0.6603
@@ -884,26 +895,26 @@
   yields-group: '7tt+X'
   order: 24
 
-'process_0812_v6/muon/v12_2023_postprocess/hist_TTHto2B.root':
-  scale: 0.10412113488175048
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023_postprocess/hist_TTHto2B.root':
+  scale: 0.10433974321733573
   type: mc
   pretty-name: 'TTHto2B'
-  cross-section: 0.5742
+  cross-section: 0.3344  # 0.5742 * 0.5824 (BR H->bb)
   group: GttV
   yields-group: '7tt+X'
   order: 25
 
-'process_0812_v6/muon/v12_2023_postprocess/hist_TTHtoNon2B.root':
-  scale: 0.10412113488175048
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023_postprocess/hist_TTHtoNon2B.root':
+  scale: 0.10433974321733573
   type: mc
   pretty-name: 'TTHtoNon2B'
-  cross-section: 0.5742
+  cross-section: 0.2398  # 0.5742 * 0.4176 (BR H->non-bb)
   group: GttV
   yields-group: '7tt+X'
   order: 26
 
-'process_0812_v6/muon/v12_2023_postprocess/hist_WtoLNu-2Jets_0J.root':
-  scale: 0.10412113488175048
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023_postprocess/hist_WtoLNu-2Jets_0J.root':
+  scale: 0.10433974321733573
   type: mc
   pretty-name: 'WtoLNu_2Jets'
   cross-section: 55760
@@ -911,8 +922,8 @@
   yields-group: '6W+Jets'
   order: 27
 
-'process_0812_v6/muon/v12_2023_postprocess/hist_WtoLNu-2Jets_1J.root':
-  scale: 0.10412113488175048
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023_postprocess/hist_WtoLNu-2Jets_1J.root':
+  scale: 0.10433974321733573
   type: mc
   pretty-name: 'WtoLNu_2Jets'
   cross-section: 9529
@@ -920,8 +931,8 @@
   yields-group: '6W+Jets'
   order: 28
 
-'process_0812_v6/muon/v12_2023_postprocess/hist_WtoLNu-2Jets_2J.root':
-  scale: 0.10412113488175048
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023_postprocess/hist_WtoLNu-2Jets_2J.root':
+  scale: 0.10433974321733573
   type: mc
   pretty-name: 'WtoLNu_2Jets'
   cross-section: 3532
@@ -929,8 +940,8 @@
   yields-group: '6W+Jets'
   order: 29
 
-'process_0812_v6/muon/v12_2023_postprocess/hist_WW.root':
-  scale: 0.10412113488175048
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023_postprocess/hist_WW.root':
+  scale: 0.10433974321733573
   type: mc
   pretty-name: 'WW'
   cross-section: 80.23
@@ -938,8 +949,8 @@
   yields-group: '8VV'
   order: 26
 
-'process_0812_v6/muon/v12_2023_postprocess/hist_WZ.root':
-  scale: 0.10412113488175048
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023_postprocess/hist_WZ.root':
+  scale: 0.10433974321733573
   type: mc
   pretty-name: 'WZ'
   cross-section: 29.1
@@ -947,8 +958,8 @@
   yields-group: '8VV'
   order: 27
 
-'process_0812_v6/muon/v12_2023_postprocess/hist_ZZ.root':
-  scale: 0.10412113488175048
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023_postprocess/hist_ZZ.root':
+  scale: 0.10433974321733573
   type: mc
   pretty-name: 'ZZ'
   cross-section: 13.15
@@ -956,8 +967,17 @@
   yields-group: '8VV'
   order: 28
 
-'process_0812_v6/muon/v12_2023_postprocess/hist_QCD_Pt20To30_MuEnriched.root':
-  scale: 0.10412113488175048
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023_postprocess/hist_QCD_Pt15To20_MuEnriched.root':
+  scale: 0.10433974321733573
+  type: mc
+  pretty-name: 'QCD'
+  cross-section: 2982000.0
+  group: GQCD
+  yields-group: '9QCD'
+  order: 34
+
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023_postprocess/hist_QCD_Pt20To30_MuEnriched.root':
+  scale: 0.10433974321733573
   type: mc
   pretty-name: 'QCD'
   cross-section: 2679000.0
@@ -965,8 +985,8 @@
   yields-group: '9QCD'
   order: 35
 
-'process_0812_v6/muon/v12_2023_postprocess/hist_QCD_Pt30To50_MuEnriched.root':
-  scale: 0.10412113488175048
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023_postprocess/hist_QCD_Pt30To50_MuEnriched.root':
+  scale: 0.10433974321733573
   type: mc
   pretty-name: 'QCD'
   cross-section: 1497000.0
@@ -974,8 +994,8 @@
   yields-group: '9QCD'
   order: 36
 
-'process_0812_v6/muon/v12_2023_postprocess/hist_QCD_Pt50To80_MuEnriched.root':
-  scale: 0.10412113488175048
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023_postprocess/hist_QCD_Pt50To80_MuEnriched.root':
+  scale: 0.10433974321733573
   type: mc
   pretty-name: 'QCD'
   cross-section: 409500.0
@@ -983,8 +1003,8 @@
   yields-group: '9QCD'
   order: 37
 
-'process_0812_v6/muon/v12_2023_postprocess/hist_QCD_Pt80To120_MuEnriched.root':
-  scale: 0.10412113488175048
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023_postprocess/hist_QCD_Pt80To120_MuEnriched.root':
+  scale: 0.10433974321733573
   type: mc
   pretty-name: 'QCD'
   cross-section: 95130.0
@@ -992,8 +1012,8 @@
   yields-group: '9QCD'
   order: 38
 
-'process_0812_v6/muon/v12_2023_postprocess/hist_QCD_Pt120To170_MuEnriched.root':
-  scale: 0.10412113488175048
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023_postprocess/hist_QCD_Pt120To170_MuEnriched.root':
+  scale: 0.10433974321733573
   type: mc
   pretty-name: 'QCD'
   cross-section: 22980.0
@@ -1001,8 +1021,8 @@
   yields-group: '9QCD'
   order: 39
 
-'process_0812_v6/muon/v12_2023_postprocess/hist_QCD_Pt170To300_MuEnriched.root':
-  scale: 0.10412113488175048
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023_postprocess/hist_QCD_Pt170To300_MuEnriched.root':
+  scale: 0.10433974321733573
   type: mc
   pretty-name: 'QCD'
   cross-section: 7763
@@ -1010,8 +1030,8 @@
   yields-group: '9QCD'
   order: 40
 
-'process_0812_v6/muon/v12_2023_postprocess/hist_QCD_Pt300To470_MuEnriched.root':
-  scale: 0.10412113488175048
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023_postprocess/hist_QCD_Pt300To470_MuEnriched.root':
+  scale: 0.10433974321733573
   type: mc
   pretty-name: 'QCD'
   cross-section: 699.1
@@ -1019,8 +1039,8 @@
   yields-group: '9QCD'
   order: 41
 
-'process_0812_v6/muon/v12_2023_postprocess/hist_QCD_Pt470To600_MuEnriched.root':
-  scale: 0.10412113488175048
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023_postprocess/hist_QCD_Pt470To600_MuEnriched.root':
+  scale: 0.10433974321733573
   type: mc
   pretty-name: 'QCD'
   cross-section: 68.24
@@ -1028,8 +1048,8 @@
   yields-group: '9QCD'
   order: 42
 
-'process_0812_v6/muon/v12_2023_postprocess/hist_QCD_Pt600To800_MuEnriched.root':
-  scale: 0.10412113488175048
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023_postprocess/hist_QCD_Pt600To800_MuEnriched.root':
+  scale: 0.10433974321733573
   type: mc
   pretty-name: 'QCD'
   cross-section: 21.37
@@ -1037,8 +1057,8 @@
   yields-group: '9QCD'
   order: 43
 
-'process_0812_v6/muon/v12_2023_postprocess/hist_QCD_Pt800To1000_MuEnriched.root':
-  scale: 0.10412113488175048
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023_postprocess/hist_QCD_Pt800To1000_MuEnriched.root':
+  scale: 0.10433974321733573
   type: mc
   pretty-name: 'QCD'
   cross-section: 3.913
@@ -1046,48 +1066,49 @@
   yields-group: '9QCD'
   order: 44
 
-'process_0812_v6/muon/v12_2023_postprocess/hist_QCD_Pt1000_MuEnriched.root':
-  scale: 0.10412113488175048
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023_postprocess/hist_QCD_Pt1000_MuEnriched.root':
+  scale: 0.10433974321733573
   type: mc
   pretty-name: 'QCD'
   cross-section: 1.323
   group: GQCD
   yields-group: '9QCD'
   order: 45
-'process_0812_v6/muon/v12_2023BPix_postprocess/hist_Muon.root':
+
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023BPix_postprocess/hist_Muon.root':
   type: data
   pretty-name: 'Data'
   group: GData
 
-'process_0812_v6/muon/v12_2023BPix_postprocess/hist_TTtoLNu2Q.root':
-  scale: 0.055302284240048544
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023BPix_postprocess/hist_TTtoLNu2Q.root':
+  scale: 0.056236565386626386
   type: mc
   pretty-name: 'TTtoLNu2Q'
-  cross-section: 405.75
+  cross-section: 405.75  # 923.6 * 2 * 0.3258 * 0.6742 (13.6 TeV NNLO+NNLL)
   group: Gttlj
   yields-group: '2\ttbar LJ'
   order: 6
 
-'process_0812_v6/muon/v12_2023BPix_postprocess/hist_TTto2L2Nu.root':
-  scale: 0.055302284240048544
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023BPix_postprocess/hist_TTto2L2Nu.root':
+  scale: 0.056236565386626386
   type: mc
   pretty-name: 'TTTo2L2Nu'
-  cross-section: 98.04
+  cross-section: 98.04  # 923.6 * 0.3258^2 (13.6 TeV NNLO+NNLL)
   group: Gttll
   yields-group: '1\ttbar LL'
   order: 7
 
-'process_0812_v6/muon/v12_2023BPix_postprocess/hist_TTto4Q.root':
-  scale: 0.055302284240048544
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023BPix_postprocess/hist_TTto4Q.root':
+  scale: 0.056236565386626386
   type: mc
   pretty-name: 'TTto4Q'
-  cross-section: 419.82
+  cross-section: 419.82  # 923.6 * 0.6742^2 (13.6 TeV NNLO+NNLL)
   group: Gttjj
   yields-group: '3\ttbar Had'
   order: 8
 
-'process_0812_v6/muon/v12_2023BPix_postprocess/hist_DYto2L-2Jets_MLL-10to50.root':
-  scale: 0.055302284240048544
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023BPix_postprocess/hist_DYto2L-2Jets_MLL-10to50.root':
+  scale: 0.056236565386626386
   type: mc
   pretty-name: 'DYJets'
   cross-section: 20950.0
@@ -1095,8 +1116,8 @@
   yields-group: '4Z+Jets'
   order: 29
 
-'process_0812_v6/muon/v12_2023BPix_postprocess/hist_DYto2L-2Jets_MLL-50.root':
-  scale: 0.055302284240048544
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023BPix_postprocess/hist_DYto2L-2Jets_MLL-50.root':
+  scale: 0.056236565386626386
   type: mc
   pretty-name: 'DYJets'
   cross-section: 6688.0
@@ -1104,116 +1125,116 @@
   yields-group: '4Z+Jets'
   order: 30
 
-'process_0812_v6/muon/v12_2023BPix_postprocess/hist_TBbar_s-channel.root':
-  scale: 0.055302284240048544
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023BPix_postprocess/hist_TBbar_s-channel.root':
+  scale: 0.056236565386626386
   type: mc
   pretty-name: 'SingleTops'
-  cross-section: 2.278
+  cross-section: 2.360  # 7.244 * 0.3258 (LHCPhysics 13.6 TeV NNLO)
   group: GSingleT
   yields-group: '5Single Top'
   order: 9
 
-'process_0812_v6/muon/v12_2023BPix_postprocess/hist_TbarB_s-channel.root':
-  scale: 0.055302284240048544
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023BPix_postprocess/hist_TbarB_s-channel.root':
+  scale: 0.056236565386626386
   type: mc
   pretty-name: 'SingleTops'
-  cross-section: 1.43
+  cross-section: 1.477  # 4.534 * 0.3258 (LHCPhysics 13.6 TeV NNLO)
   group: GSingleT
   yields-group: '5Single Top'
   order: 10
 
-'process_0812_v6/muon/v12_2023BPix_postprocess/hist_TQbarto2Q-t-channel.root':
-  scale: 0.055302284240048544
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023BPix_postprocess/hist_TQbarto2Q-t-channel.root':
+  scale: 0.056236565386626386
   type: mc
   pretty-name: 'SingleTopt'
-  cross-section: 87.75
+  cross-section: 97.76  # 145.0 * 0.6742 (LHCPhysics 13.6 TeV NNLO)
   group: GSingleT
   yields-group: '5Single Top'
   order: 13
 
-'process_0812_v6/muon/v12_2023BPix_postprocess/hist_TQbartoLNu-t-channel.root':
-  scale: 0.055302284240048544
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023BPix_postprocess/hist_TQbartoLNu-t-channel.root':
+  scale: 0.056236565386626386
   type: mc
   pretty-name: 'SingleTopt'
-  cross-section: 42.25
+  cross-section: 47.24  # 145.0 * 0.3258 (LHCPhysics 13.6 TeV NNLO)
   group: GSingleT
   yields-group: '5Single Top'
   order: 14
 
-'process_0812_v6/muon/v12_2023BPix_postprocess/hist_TbarQto2Q-t-channel.root':
-  scale: 0.055302284240048544
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023BPix_postprocess/hist_TbarQto2Q-t-channel.root':
+  scale: 0.056236565386626386
   type: mc
   pretty-name: 'SingleTbart'
-  cross-section: 53.028
+  cross-section: 58.79  # 87.2 * 0.6742 (LHCPhysics 13.6 TeV NNLO)
   group: GSingleT
   yields-group: '5Single Top'
   order: 15
 
-'process_0812_v6/muon/v12_2023BPix_postprocess/hist_TbarQtoLNu-t-channel.root':
-  scale: 0.055302284240048544
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023BPix_postprocess/hist_TbarQtoLNu-t-channel.root':
+  scale: 0.056236565386626386
   type: mc
   pretty-name: 'SingleTbart'
-  cross-section: 25.532
+  cross-section: 28.41  # 87.2 * 0.3258 (LHCPhysics 13.6 TeV NNLO)
   group: GSingleT
   yields-group: '5Single Top'
   order: 16
 
-'process_0812_v6/muon/v12_2023BPix_postprocess/hist_TWminusto2L2Nu.root':
-  scale: 0.055302284240048544
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023BPix_postprocess/hist_TWminusto2L2Nu.root':
+  scale: 0.056236565386626386
   type: mc
   pretty-name: 'SingleTbartW'
-  cross-section: 4.00
+  cross-section: 4.665  # 43.95 * 0.3258^2 (LHCPhysics 13.6 TeV NLO+NNLL)
   group: GSingleT
   yields-group: '5Single Top'
   order: 17
 
-'process_0812_v6/muon/v12_2023BPix_postprocess/hist_TWminusto4Q.root':
-  scale: 0.055302284240048544
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023BPix_postprocess/hist_TWminusto4Q.root':
+  scale: 0.056236565386626386
   type: mc
   pretty-name: 'SingleTbartW'
-  cross-section: 16.00
+  cross-section: 19.977  # 43.95 * 0.6742^2 (LHCPhysics 13.6 TeV NLO+NNLL)
   group: GSingleT
   yields-group: '5Single Top'
   order: 18
 
-'process_0812_v6/muon/v12_2023BPix_postprocess/hist_TWminustoLNu2Q.root':
-  scale: 0.055302284240048544
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023BPix_postprocess/hist_TWminustoLNu2Q.root':
+  scale: 0.056236565386626386
   type: mc
   pretty-name: 'SingleTbartW'
-  cross-section: 16.00
+  cross-section: 19.308  # 43.95 * 2 * 0.3258 * 0.6742 (LHCPhysics 13.6 TeV NLO+NNLL)
   group: GSingleT
   yields-group: '5Single Top'
   order: 19
 
-'process_0812_v6/muon/v12_2023BPix_postprocess/hist_TbarWplusto2L2Nu.root':
-  scale: 0.055302284240048544
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023BPix_postprocess/hist_TbarWplusto2L2Nu.root':
+  scale: 0.056236565386626386
   type: mc
   pretty-name: 'SingleTbartW'
-  cross-section: 4.01
+  cross-section: 4.665  # 43.95 * 0.3258^2 (LHCPhysics 13.6 TeV NLO+NNLL)
   group: GSingleT
   yields-group: '5Single Top'
   order: 20
 
-'process_0812_v6/muon/v12_2023BPix_postprocess/hist_TbarWplusto4Q.root':
-  scale: 0.055302284240048544
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023BPix_postprocess/hist_TbarWplusto4Q.root':
+  scale: 0.056236565386626386
   type: mc
   pretty-name: 'SingleTbartW'
-  cross-section: 16.02
+  cross-section: 19.977  # 43.95 * 0.6742^2 (LHCPhysics 13.6 TeV NLO+NNLL)
   group: GSingleT
   yields-group: '5Single Top'
   order: 21
 
-'process_0812_v6/muon/v12_2023BPix_postprocess/hist_TbarWplustoLNu2Q.root':
-  scale: 0.055302284240048544
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023BPix_postprocess/hist_TbarWplustoLNu2Q.root':
+  scale: 0.056236565386626386
   type: mc
   pretty-name: 'SingleTbartW'
-  cross-section: 16.02
+  cross-section: 19.308  # 43.95 * 2 * 0.3258 * 0.6742 (LHCPhysics 13.6 TeV NLO+NNLL)
   group: GSingleT
   yields-group: '5Single Top'
   order: 22
 
-'process_0812_v6/muon/v12_2023BPix_postprocess/hist_TTWtoQQ.root':
-  scale: 0.055302284240048544
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023BPix_postprocess/hist_TTWtoQQ.root':
+  scale: 0.056236565386626386
   type: mc
   pretty-name: 'TTWtoQQ'
   cross-section: 0.4678
@@ -1221,8 +1242,8 @@
   yields-group: '7tt+X'
   order: 23
 
-'process_0812_v6/muon/v12_2023BPix_postprocess/hist_TTZtoQQ.root':
-  scale: 0.055302284240048544
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023BPix_postprocess/hist_TTZtoQQ.root':
+  scale: 0.056236565386626386
   type: mc
   pretty-name: 'TTZtoQQ'
   cross-section: 0.6603
@@ -1230,26 +1251,26 @@
   yields-group: '7tt+X'
   order: 24
 
-'process_0812_v6/muon/v12_2023BPix_postprocess/hist_TTHto2B.root':
-  scale: 0.055302284240048544
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023BPix_postprocess/hist_TTHto2B.root':
+  scale: 0.056236565386626386
   type: mc
   pretty-name: 'TTHto2B'
-  cross-section: 0.5742
+  cross-section: 0.3344  # 0.5742 * 0.5824 (BR H->bb)
   group: GttV
   yields-group: '7tt+X'
   order: 25
 
-'process_0812_v6/muon/v12_2023BPix_postprocess/hist_TTHtoNon2B.root':
-  scale: 0.055302284240048544
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023BPix_postprocess/hist_TTHtoNon2B.root':
+  scale: 0.056236565386626386
   type: mc
   pretty-name: 'TTHtoNon2B'
-  cross-section: 0.5742
+  cross-section: 0.2398  # 0.5742 * 0.4176 (BR H->non-bb)
   group: GttV
   yields-group: '7tt+X'
   order: 26
 
-'process_0812_v6/muon/v12_2023BPix_postprocess/hist_WtoLNu-2Jets_0J.root':
-  scale: 0.055302284240048544
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023BPix_postprocess/hist_WtoLNu-2Jets_0J.root':
+  scale: 0.056236565386626386
   type: mc
   pretty-name: 'WtoLNu_2Jets'
   cross-section: 55760
@@ -1257,8 +1278,8 @@
   yields-group: '6W+Jets'
   order: 27
 
-'process_0812_v6/muon/v12_2023BPix_postprocess/hist_WtoLNu-2Jets_1J.root':
-  scale: 0.055302284240048544
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023BPix_postprocess/hist_WtoLNu-2Jets_1J.root':
+  scale: 0.056236565386626386
   type: mc
   pretty-name: 'WtoLNu_2Jets'
   cross-section: 9529
@@ -1266,8 +1287,8 @@
   yields-group: '6W+Jets'
   order: 28
 
-'process_0812_v6/muon/v12_2023BPix_postprocess/hist_WtoLNu-2Jets_2J.root':
-  scale: 0.055302284240048544
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023BPix_postprocess/hist_WtoLNu-2Jets_2J.root':
+  scale: 0.056236565386626386
   type: mc
   pretty-name: 'WtoLNu_2Jets'
   cross-section: 3532
@@ -1275,8 +1296,8 @@
   yields-group: '6W+Jets'
   order: 29
 
-'process_0812_v6/muon/v12_2023BPix_postprocess/hist_WW.root':
-  scale: 0.055302284240048544
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023BPix_postprocess/hist_WW.root':
+  scale: 0.056236565386626386
   type: mc
   pretty-name: 'WW'
   cross-section: 80.23
@@ -1284,8 +1305,8 @@
   yields-group: '8VV'
   order: 26
 
-'process_0812_v6/muon/v12_2023BPix_postprocess/hist_WZ.root':
-  scale: 0.055302284240048544
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023BPix_postprocess/hist_WZ.root':
+  scale: 0.056236565386626386
   type: mc
   pretty-name: 'WZ'
   cross-section: 29.1
@@ -1293,8 +1314,8 @@
   yields-group: '8VV'
   order: 27
 
-'process_0812_v6/muon/v12_2023BPix_postprocess/hist_ZZ.root':
-  scale: 0.055302284240048544
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023BPix_postprocess/hist_ZZ.root':
+  scale: 0.056236565386626386
   type: mc
   pretty-name: 'ZZ'
   cross-section: 13.15
@@ -1302,8 +1323,17 @@
   yields-group: '8VV'
   order: 28
 
-'process_0812_v6/muon/v12_2023BPix_postprocess/hist_QCD_Pt20To30_MuEnriched.root':
-  scale: 0.055302284240048544
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023BPix_postprocess/hist_QCD_Pt15To20_MuEnriched.root':
+  scale: 0.056236565386626386
+  type: mc
+  pretty-name: 'QCD'
+  cross-section: 2982000.0
+  group: GQCD
+  yields-group: '9QCD'
+  order: 34
+
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023BPix_postprocess/hist_QCD_Pt20To30_MuEnriched.root':
+  scale: 0.056236565386626386
   type: mc
   pretty-name: 'QCD'
   cross-section: 2679000.0
@@ -1311,8 +1341,8 @@
   yields-group: '9QCD'
   order: 35
 
-'process_0812_v6/muon/v12_2023BPix_postprocess/hist_QCD_Pt30To50_MuEnriched.root':
-  scale: 0.055302284240048544
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023BPix_postprocess/hist_QCD_Pt30To50_MuEnriched.root':
+  scale: 0.056236565386626386
   type: mc
   pretty-name: 'QCD'
   cross-section: 1497000.0
@@ -1320,8 +1350,8 @@
   yields-group: '9QCD'
   order: 36
 
-'process_0812_v6/muon/v12_2023BPix_postprocess/hist_QCD_Pt50To80_MuEnriched.root':
-  scale: 0.055302284240048544
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023BPix_postprocess/hist_QCD_Pt50To80_MuEnriched.root':
+  scale: 0.056236565386626386
   type: mc
   pretty-name: 'QCD'
   cross-section: 409500.0
@@ -1329,8 +1359,8 @@
   yields-group: '9QCD'
   order: 37
 
-'process_0812_v6/muon/v12_2023BPix_postprocess/hist_QCD_Pt80To120_MuEnriched.root':
-  scale: 0.055302284240048544
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023BPix_postprocess/hist_QCD_Pt80To120_MuEnriched.root':
+  scale: 0.056236565386626386
   type: mc
   pretty-name: 'QCD'
   cross-section: 95130.0
@@ -1338,8 +1368,8 @@
   yields-group: '9QCD'
   order: 38
 
-'process_0812_v6/muon/v12_2023BPix_postprocess/hist_QCD_Pt120To170_MuEnriched.root':
-  scale: 0.055302284240048544
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023BPix_postprocess/hist_QCD_Pt120To170_MuEnriched.root':
+  scale: 0.056236565386626386
   type: mc
   pretty-name: 'QCD'
   cross-section: 22980.0
@@ -1347,8 +1377,8 @@
   yields-group: '9QCD'
   order: 39
 
-'process_0812_v6/muon/v12_2023BPix_postprocess/hist_QCD_Pt170To300_MuEnriched.root':
-  scale: 0.055302284240048544
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023BPix_postprocess/hist_QCD_Pt170To300_MuEnriched.root':
+  scale: 0.056236565386626386
   type: mc
   pretty-name: 'QCD'
   cross-section: 7763
@@ -1356,8 +1386,8 @@
   yields-group: '9QCD'
   order: 40
 
-'process_0812_v6/muon/v12_2023BPix_postprocess/hist_QCD_Pt300To470_MuEnriched.root':
-  scale: 0.055302284240048544
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023BPix_postprocess/hist_QCD_Pt300To470_MuEnriched.root':
+  scale: 0.056236565386626386
   type: mc
   pretty-name: 'QCD'
   cross-section: 699.1
@@ -1365,8 +1395,8 @@
   yields-group: '9QCD'
   order: 41
 
-'process_0812_v6/muon/v12_2023BPix_postprocess/hist_QCD_Pt470To600_MuEnriched.root':
-  scale: 0.055302284240048544
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023BPix_postprocess/hist_QCD_Pt470To600_MuEnriched.root':
+  scale: 0.056236565386626386
   type: mc
   pretty-name: 'QCD'
   cross-section: 68.24
@@ -1374,8 +1404,8 @@
   yields-group: '9QCD'
   order: 42
 
-'process_0812_v6/muon/v12_2023BPix_postprocess/hist_QCD_Pt600To800_MuEnriched.root':
-  scale: 0.055302284240048544
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023BPix_postprocess/hist_QCD_Pt600To800_MuEnriched.root':
+  scale: 0.056236565386626386
   type: mc
   pretty-name: 'QCD'
   cross-section: 21.37
@@ -1383,8 +1413,8 @@
   yields-group: '9QCD'
   order: 43
 
-'process_0812_v6/muon/v12_2023BPix_postprocess/hist_QCD_Pt800To1000_MuEnriched.root':
-  scale: 0.055302284240048544
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023BPix_postprocess/hist_QCD_Pt800To1000_MuEnriched.root':
+  scale: 0.056236565386626386
   type: mc
   pretty-name: 'QCD'
   cross-section: 3.913
@@ -1392,48 +1422,49 @@
   yields-group: '9QCD'
   order: 44
 
-'process_0812_v6/muon/v12_2023BPix_postprocess/hist_QCD_Pt1000_MuEnriched.root':
-  scale: 0.055302284240048544
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v12_2023BPix_postprocess/hist_QCD_Pt1000_MuEnriched.root':
+  scale: 0.056236565386626386
   type: mc
   pretty-name: 'QCD'
   cross-section: 1.323
   group: GQCD
   yields-group: '9QCD'
   order: 45
-'process_0812_v6/muon/v15_2024_postprocess/hist_Muon.root':
+
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v15_2024_postprocess/hist_Muon.root':
   type: data
   pretty-name: 'Data'
   group: GData
 
-'process_0812_v6/muon/v15_2024_postprocess/hist_TTtoLNu2Q.root':
-  scale: 0.6378107059745308
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v15_2024_postprocess/hist_TTtoLNu2Q.root':
+  scale: 0.6380061581362924
   type: mc
   pretty-name: 'TTtoLNu2Q'
-  cross-section: 407.4
+  cross-section: 405.75  # 923.6 * 2 * 0.3258 * 0.6742 (13.6 TeV NNLO+NNLL)
   group: Gttlj
   yields-group: '2\ttbar LJ'
   order: 13
 
-'process_0812_v6/muon/v15_2024_postprocess/hist_TTto2L2Nu.root':
-  scale: 0.6378107059745308
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v15_2024_postprocess/hist_TTto2L2Nu.root':
+  scale: 0.6380061581362924
   type: mc
   pretty-name: 'TTTo2L2Nu'
-  cross-section: 98.88
+  cross-section: 98.04  # 923.6 * 0.3258^2 (13.6 TeV NNLO+NNLL)
   group: Gttll
   yields-group: '1\ttbar LL'
   order: 14
 
-'process_0812_v6/muon/v15_2024_postprocess/hist_TTto4Q.root':
-  scale: 0.6378107059745308
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v15_2024_postprocess/hist_TTto4Q.root':
+  scale: 0.6380061581362924
   type: mc
   pretty-name: 'TTto4Q'
-  cross-section: 419.82
+  cross-section: 419.82  # 923.6 * 0.6742^2 (13.6 TeV NNLO+NNLL)
   group: Gttjj
   yields-group: '3\ttbar Had'
   order: 15
 
-'process_0812_v6/muon/v15_2024_postprocess/hist_DYto2E-2Jets_MLL-10-50.root':
-  scale: 0.6378107059745308
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v15_2024_postprocess/hist_DYto2E-2Jets_MLL-10-50.root':
+  scale: 0.6380061581362924
   type: mc
   pretty-name: 'DYJets'
   cross-section: 7046.7
@@ -1441,8 +1472,8 @@
   yields-group: '4Z+Jets'
   order: 16
 
-'process_0812_v6/muon/v15_2024_postprocess/hist_DYto2E-2Jets_MLL-50.root':
-  scale: 0.6378107059745308
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v15_2024_postprocess/hist_DYto2E-2Jets_MLL-50.root':
+  scale: 0.6380061581362924
   type: mc
   pretty-name: 'DYJets'
   cross-section: 2124.08
@@ -1450,8 +1481,8 @@
   yields-group: '4Z+Jets'
   order: 17
 
-'process_0812_v6/muon/v15_2024_postprocess/hist_DYto2Mu-2Jets_MLL-10-50.root':
-  scale: 0.6378107059745308
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v15_2024_postprocess/hist_DYto2Mu-2Jets_MLL-10-50.root':
+  scale: 0.6380061581362924
   type: mc
   pretty-name: 'DYJets'
   cross-section: 7063.3
@@ -1459,8 +1490,8 @@
   yields-group: '4Z+Jets'
   order: 18
 
-'process_0812_v6/muon/v15_2024_postprocess/hist_DYto2Mu-2Jets_MLL-50.root':
-  scale: 0.6378107059745308
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v15_2024_postprocess/hist_DYto2Mu-2Jets_MLL-50.root':
+  scale: 0.6380061581362924
   type: mc
   pretty-name: 'DYJets'
   cross-section: 2124.08
@@ -1468,8 +1499,8 @@
   yields-group: '4Z+Jets'
   order: 19
 
-'process_0812_v6/muon/v15_2024_postprocess/hist_DYto2Tau-2Jets_MLL-10-50.root':
-  scale: 0.6378107059745308
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v15_2024_postprocess/hist_DYto2Tau-2Jets_MLL-10-50.root':
+  scale: 0.6380061581362924
   type: mc
   pretty-name: 'DYJets'
   cross-section: 7053.3
@@ -1477,8 +1508,8 @@
   yields-group: '4Z+Jets'
   order: 20
 
-'process_0812_v6/muon/v15_2024_postprocess/hist_DYto2Tau-2Jets_MLL-50.root':
-  scale: 0.6378107059745308
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v15_2024_postprocess/hist_DYto2Tau-2Jets_MLL-50.root':
+  scale: 0.6380061581362924
   type: mc
   pretty-name: 'DYJets'
   cross-section: 2124.08
@@ -1486,152 +1517,152 @@
   yields-group: '4Z+Jets'
   order: 21
 
-'process_0812_v6/muon/v15_2024_postprocess/hist_TBbarto2Q_s-channel.root':
-  scale: 0.6378107059745308
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v15_2024_postprocess/hist_TBbarto2Q_s-channel.root':
+  scale: 0.6380061581362924
   type: mc
   pretty-name: 'SingleTops'
-  cross-section: 4.065
+  cross-section: 4.884  # 7.244 * 0.6742 (LHCPhysics 13.6 TeV NNLO)
   group: GSingleT
   yields-group: '5Single Top'
   order: 22
 
-'process_0812_v6/muon/v15_2024_postprocess/hist_TBbartoLNu_s-channel.root':
-  scale: 0.6378107059745308
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v15_2024_postprocess/hist_TBbartoLNu_s-channel.root':
+  scale: 0.6380061581362924
   type: mc
   pretty-name: 'SingleTops'
-  cross-section: 2.033
+  cross-section: 2.360  # 7.244 * 0.3258 (LHCPhysics 13.6 TeV NNLO)
   group: GSingleT
   yields-group: '5Single Top'
   order: 23
 
-'process_0812_v6/muon/v15_2024_postprocess/hist_TbarBto2Q_s-channel.root':
-  scale: 0.6378107059745308
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v15_2024_postprocess/hist_TbarBto2Q_s-channel.root':
+  scale: 0.6380061581362924
   type: mc
   pretty-name: 'SingleTops'
-  cross-section: 2.55
+  cross-section: 3.057  # 4.534 * 0.6742 (LHCPhysics 13.6 TeV NNLO)
   group: GSingleT
   yields-group: '5Single Top'
   order: 24
 
-'process_0812_v6/muon/v15_2024_postprocess/hist_TbarBtoLNu_s-channel.root':
-  scale: 0.6378107059745308
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v15_2024_postprocess/hist_TbarBtoLNu_s-channel.root':
+  scale: 0.6380061581362924
   type: mc
   pretty-name: 'SingleTops'
-  cross-section: 1.275
+  cross-section: 1.477  # 4.534 * 0.3258 (LHCPhysics 13.6 TeV NNLO)
   group: GSingleT
   yields-group: '5Single Top'
   order: 25
 
-'process_0812_v6/muon/v15_2024_postprocess/hist_TBbarQto2Q_t-channel.root':
-  scale: 0.6378107059745308
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v15_2024_postprocess/hist_TBbarQto2Q_t-channel.root':
+  scale: 0.6380061581362924
   type: mc
   pretty-name: 'SingleTops'
-  cross-section: 77.26
+  cross-section: 97.76  # 145.0 * 0.6742 (LHCPhysics 13.6 TeV NNLO)
   group: GSingleT
   yields-group: '5Single Top'
   order: 26
 
-'process_0812_v6/muon/v15_2024_postprocess/hist_TBbarQtoLNu_t-channel.root':
-  scale: 0.6378107059745308
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v15_2024_postprocess/hist_TBbarQtoLNu_t-channel.root':
+  scale: 0.6380061581362924
   type: mc
   pretty-name: 'SingleTops'
-  cross-section: 38.6
+  cross-section: 47.24  # 145.0 * 0.3258 (LHCPhysics 13.6 TeV NNLO)
   group: GSingleT
   yields-group: '5Single Top'
   order: 27
 
-'process_0812_v6/muon/v15_2024_postprocess/hist_TbarBQto2Q_t-channel.root':
-  scale: 0.6378107059745308
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v15_2024_postprocess/hist_TbarBQto2Q_t-channel.root':
+  scale: 0.6380061581362924
   type: mc
   pretty-name: 'SingleTops'
-  cross-section: 46.73
+  cross-section: 58.79  # 87.2 * 0.6742 (LHCPhysics 13.6 TeV NNLO)
   group: GSingleT
   yields-group: '5Single Top'
   order: 28
 
-'process_0812_v6/muon/v15_2024_postprocess/hist_TbarBQtoLNu_t-channel.root':
-  scale: 0.6378107059745308
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v15_2024_postprocess/hist_TbarBQtoLNu_t-channel.root':
+  scale: 0.6380061581362924
   type: mc
   pretty-name: 'SingleTops'
-  cross-section: 23.34
+  cross-section: 28.41  # 87.2 * 0.3258 (LHCPhysics 13.6 TeV NNLO)
   group: GSingleT
   yields-group: '5Single Top'
   order: 29
 
-'process_0812_v6/muon/v15_2024_postprocess/hist_TWminusto2L2Nu.root':
-  scale: 0.6378107059745308
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v15_2024_postprocess/hist_TWminusto2L2Nu.root':
+  scale: 0.6380061581362924
   type: mc
   pretty-name: 'SingleTops'
-  cross-section: 4
+  cross-section: 4.665  # 43.95 * 0.3258^2 (LHCPhysics 13.6 TeV NLO+NNLL)
   group: GSingleT
   yields-group: '5Single Top'
   order: 30
 
-'process_0812_v6/muon/v15_2024_postprocess/hist_TWminusto4Q.root':
-  scale: 0.6378107059745308
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v15_2024_postprocess/hist_TWminusto4Q.root':
+  scale: 0.6380061581362924
   type: mc
   pretty-name: 'SingleTops'
-  cross-section: 16.0
+  cross-section: 19.977  # 43.95 * 0.6742^2 (LHCPhysics 13.6 TeV NLO+NNLL)
   group: GSingleT
   yields-group: '5Single Top'
   order: 31
 
-'process_0812_v6/muon/v15_2024_postprocess/hist_TWminustoLNu2Q.root':
-  scale: 0.6378107059745308
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v15_2024_postprocess/hist_TWminustoLNu2Q.root':
+  scale: 0.6380061581362924
   type: mc
   pretty-name: 'SingleTops'
-  cross-section: 16.0
+  cross-section: 19.308  # 43.95 * 2 * 0.3258 * 0.6742 (LHCPhysics 13.6 TeV NLO+NNLL)
   group: GSingleT
   yields-group: '5Single Top'
   order: 32
 
-'process_0812_v6/muon/v15_2024_postprocess/hist_TbarWplusto2L2Nu.root':
-  scale: 0.6378107059745308
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v15_2024_postprocess/hist_TbarWplusto2L2Nu.root':
+  scale: 0.6380061581362924
   type: mc
   pretty-name: 'SingleTops'
-  cross-section: 4.01
+  cross-section: 4.665  # 43.95 * 0.3258^2 (LHCPhysics 13.6 TeV NLO+NNLL)
   group: GSingleT
   yields-group: '5Single Top'
   order: 33
 
-'process_0812_v6/muon/v15_2024_postprocess/hist_TbarWplusto4Q.root':
-  scale: 0.6378107059745308
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v15_2024_postprocess/hist_TbarWplusto4Q.root':
+  scale: 0.6380061581362924
   type: mc
   pretty-name: 'SingleTops'
-  cross-section: 16.02
+  cross-section: 19.977  # 43.95 * 0.6742^2 (LHCPhysics 13.6 TeV NLO+NNLL)
   group: GSingleT
   yields-group: '5Single Top'
   order: 34
 
-'process_0812_v6/muon/v15_2024_postprocess/hist_TbarWplustoLNu2Q.root':
-  scale: 0.6378107059745308
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v15_2024_postprocess/hist_TbarWplustoLNu2Q.root':
+  scale: 0.6380061581362924
   type: mc
   pretty-name: 'SingleTops'
-  cross-section: 16.02
+  cross-section: 19.308  # 43.95 * 2 * 0.3258 * 0.6742 (LHCPhysics 13.6 TeV NLO+NNLL)
   group: GSingleT
   yields-group: '5Single Top'
   order: 35
 
-'process_0812_v6/muon/v15_2024_postprocess/hist_TTHto2B.root':
-  scale: 0.6378107059745308
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v15_2024_postprocess/hist_TTHto2B.root':
+  scale: 0.6380061581362924
   type: mc
   pretty-name: 'ttHto2B'
-  cross-section: 0.5742
+  cross-section: 0.3344  # 0.5742 * 0.5824 (BR H->bb)
   group: GttV
   yields-group: '7tt+X'
   order: 36
 
-'process_0812_v6/muon/v15_2024_postprocess/hist_TTHtoNon2B.root':
-  scale: 0.6378107059745308
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v15_2024_postprocess/hist_TTHtoNon2B.root':
+  scale: 0.6380061581362924
   type: mc
   pretty-name: 'ttHtoNon2B'
-  cross-section: 0.5742
+  cross-section: 0.2398  # 0.5742 * 0.4176 (BR H->non-bb)
   group: GttV
   yields-group: '7tt+X'
   order: 37
 
-'process_0812_v6/muon/v15_2024_postprocess/hist_TTWtoQQ.root':
-  scale: 0.6378107059745308
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v15_2024_postprocess/hist_TTWtoQQ.root':
+  scale: 0.6380061581362924
   type: mc
   pretty-name: 'TTWtoQQ'
   cross-section: 0.4678
@@ -1639,8 +1670,8 @@
   yields-group: '7tt+X'
   order: 38
 
-'process_0812_v6/muon/v15_2024_postprocess/hist_TTZtoQQ.root':
-  scale: 0.6378107059745308
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v15_2024_postprocess/hist_TTZtoQQ.root':
+  scale: 0.6380061581362924
   type: mc
   pretty-name: 'TTZtoQQ'
   cross-section: 0.6337
@@ -1648,8 +1679,8 @@
   yields-group: '7tt+X'
   order: 39
 
-'process_0812_v6/muon/v15_2024_postprocess/hist_WW.root':
-  scale: 0.6378107059745308
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v15_2024_postprocess/hist_WW.root':
+  scale: 0.6380061581362924
   type: mc
   pretty-name: 'WW'
   cross-section: 80.23
@@ -1657,8 +1688,8 @@
   yields-group: '8VV'
   order: 38
 
-'process_0812_v6/muon/v15_2024_postprocess/hist_WZ.root':
-  scale: 0.6378107059745308
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v15_2024_postprocess/hist_WZ.root':
+  scale: 0.6380061581362924
   type: mc
   pretty-name: 'WZ'
   cross-section: 29.1
@@ -1666,8 +1697,8 @@
   yields-group: '8VV'
   order: 39
 
-'process_0812_v6/muon/v15_2024_postprocess/hist_ZZ.root':
-  scale: 0.6378107059745308
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v15_2024_postprocess/hist_ZZ.root':
+  scale: 0.6380061581362924
   type: mc
   pretty-name: 'ZZ'
   cross-section: 13.15
@@ -1675,8 +1706,8 @@
   yields-group: '8VV'
   order: 40
 
-'process_0812_v6/muon/v15_2024_postprocess/hist_WtoENu-4Jets.root':
-  scale: 0.6378107059745308
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v15_2024_postprocess/hist_WtoENu-4Jets.root':
+  scale: 0.6380061581362924
   type: mc
   pretty-name: 'WtoLNu'
   cross-section: 21132.0
@@ -1684,8 +1715,8 @@
   yields-group: '6W+Jets'
   order: 41
 
-'process_0812_v6/muon/v15_2024_postprocess/hist_WtoMuNu-4Jets.root':
-  scale: 0.6378107059745308
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v15_2024_postprocess/hist_WtoMuNu-4Jets.root':
+  scale: 0.6380061581362924
   type: mc
   pretty-name: 'WtoLNu'
   cross-section: 21132.0
@@ -1693,8 +1724,8 @@
   yields-group: '6W+Jets'
   order: 42
 
-'process_0812_v6/muon/v15_2024_postprocess/hist_WtoTauNu-4Jets.root':
-  scale: 0.6378107059745308
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v15_2024_postprocess/hist_WtoTauNu-4Jets.root':
+  scale: 0.6380061581362924
   type: mc
   pretty-name: 'WtoLNu'
   cross-section: 21449.0
@@ -1702,8 +1733,8 @@
   yields-group: '6W+Jets'
   order: 43
 
-'process_0812_v6/muon/v15_2024_postprocess/hist_QCD_Pt15To20_MuEnriched.root':
-  scale: 0.6378107059745308
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v15_2024_postprocess/hist_QCD_Pt15To20_MuEnriched.root':
+  scale: 0.6380061581362924
   type: mc
   pretty-name: 'QCD'
   cross-section: 3018000.0
@@ -1711,8 +1742,8 @@
   yields-group: '9QCD'
   order: 44
 
-'process_0812_v6/muon/v15_2024_postprocess/hist_QCD_Pt20To30_MuEnriched.root':
-  scale: 0.6378107059745308
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v15_2024_postprocess/hist_QCD_Pt20To30_MuEnriched.root':
+  scale: 0.6380061581362924
   type: mc
   pretty-name: 'QCD'
   cross-section: 2701000.0
@@ -1720,8 +1751,8 @@
   yields-group: '9QCD'
   order: 45
 
-'process_0812_v6/muon/v15_2024_postprocess/hist_QCD_Pt30To50_MuEnriched.root':
-  scale: 0.6378107059745308
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v15_2024_postprocess/hist_QCD_Pt30To50_MuEnriched.root':
+  scale: 0.6380061581362924
   type: mc
   pretty-name: 'QCD'
   cross-section: 1461000.0
@@ -1729,8 +1760,8 @@
   yields-group: '9QCD'
   order: 46
 
-'process_0812_v6/muon/v15_2024_postprocess/hist_QCD_Pt50To80_MuEnriched.root':
-  scale: 0.6378107059745308
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v15_2024_postprocess/hist_QCD_Pt50To80_MuEnriched.root':
+  scale: 0.6380061581362924
   type: mc
   pretty-name: 'QCD'
   cross-section: 407600.0
@@ -1738,17 +1769,17 @@
   yields-group: '9QCD'
   order: 47
 
-'process_0812_v6/muon/v15_2024_postprocess/hist_QCD_Pt80To120_MuEnriched.root':
-  scale: 0.6378107059745308
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v15_2024_postprocess/hist_QCD_Pt80To120_MuEnriched.root':
+  scale: 0.6380061581362924
   type: mc
   pretty-name: 'QCD'
-  cross-section: 26070.0
+  cross-section: 96070.0
   group: GQCD
   yields-group: '9QCD'
   order: 48
 
-'process_0812_v6/muon/v15_2024_postprocess/hist_QCD_Pt120To170_MuEnriched.root':
-  scale: 0.6378107059745308
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v15_2024_postprocess/hist_QCD_Pt120To170_MuEnriched.root':
+  scale: 0.6380061581362924
   type: mc
   pretty-name: 'QCD'
   cross-section: 23140.0
@@ -1756,8 +1787,8 @@
   yields-group: '9QCD'
   order: 49
 
-'process_0812_v6/muon/v15_2024_postprocess/hist_QCD_Pt170To300_MuEnriched.root':
-  scale: 0.6378107059745308
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v15_2024_postprocess/hist_QCD_Pt170To300_MuEnriched.root':
+  scale: 0.6380061581362924
   type: mc
   pretty-name: 'QCD'
   cross-section: 7754.0
@@ -1765,8 +1796,8 @@
   yields-group: '9QCD'
   order: 50
 
-'process_0812_v6/muon/v15_2024_postprocess/hist_QCD_Pt300To470_MuEnriched.root':
-  scale: 0.6378107059745308
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v15_2024_postprocess/hist_QCD_Pt300To470_MuEnriched.root':
+  scale: 0.6380061581362924
   type: mc
   pretty-name: 'QCD'
   cross-section: 699.6
@@ -1774,8 +1805,8 @@
   yields-group: '9QCD'
   order: 51
 
-'process_0812_v6/muon/v15_2024_postprocess/hist_QCD_Pt470To600_MuEnriched.root':
-  scale: 0.6378107059745308
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v15_2024_postprocess/hist_QCD_Pt470To600_MuEnriched.root':
+  scale: 0.6380061581362924
   type: mc
   pretty-name: 'QCD'
   cross-section: 67.67
@@ -1783,8 +1814,8 @@
   yields-group: '9QCD'
   order: 52
 
-'process_0812_v6/muon/v15_2024_postprocess/hist_QCD_Pt600To800_MuEnriched.root':
-  scale: 0.6378107059745308
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v15_2024_postprocess/hist_QCD_Pt600To800_MuEnriched.root':
+  scale: 0.6380061581362924
   type: mc
   pretty-name: 'QCD'
   cross-section: 21.27
@@ -1792,8 +1823,8 @@
   yields-group: '9QCD'
   order: 53
 
-'process_0812_v6/muon/v15_2024_postprocess/hist_QCD_Pt800To1000_MuEnriched.root':
-  scale: 0.6378107059745308
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v15_2024_postprocess/hist_QCD_Pt800To1000_MuEnriched.root':
+  scale: 0.6380061581362924
   type: mc
   pretty-name: 'QCD'
   cross-section: 3.89
@@ -1801,11 +1832,12 @@
   yields-group: '9QCD'
   order: 54
 
-'process_0812_v6/muon/v15_2024_postprocess/hist_QCD_Pt1000_MuEnriched.root':
-  scale: 0.6378107059745308
+'/home/itseyes/github/anti_NanoAODRun3/DNN/DNN_1111_tauff_v1.1/muon/v15_2024_postprocess/hist_QCD_Pt1000_MuEnriched.root':
+  scale: 0.6380061581362924
   type: mc
   pretty-name: 'QCD'
   cross-section: 1.323
   group: GQCD
   yields-group: '9QCD'
   order: 55
+

@@ -48,6 +48,7 @@ systematics:
   - diboson_xsec: {type: const, value: 1.30, on: '(hist_WW|hist_WZ|hist_ZZ|WW|WZ|ZZ)'}
   - dy_xsec: {type: const, value: 1.30, on: '(hist_DY|DYJets|DY)'}
   - qcd_xsec: {type: const, value: 1.5, on: 'QCD'}
+  - muExtra: {type: const, value: 1.005}  # TOP-23-008: 0.5% phase-space extrapolation
   - tes
   - jer
   - jesAbsolute
@@ -178,4 +179,4 @@ systematics:
   - tauidjetStat1dm112024
 
 plots:
-  include: ['histos_yield.yml', 'histos.yml', 'histos_reco.yml']
+  include: ['histos_dnn.yml']
