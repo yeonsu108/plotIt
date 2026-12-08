@@ -328,10 +328,10 @@ namespace plotIt {
                           syst_error_dn = 0.0;
                       } else {
                           syst_error_up = 0.0;
-                          syst_error_dn = std::max(temp_syst_error_up, temp_syst_error_dn);
+                          syst_error_dn = std::min(temp_syst_error_up, temp_syst_error_dn);
                       }
                   }
-                  float syst_error = std::max(syst_error_up, syst_error_dn);
+                  float syst_error = std::max(std::abs(syst_error_up), std::abs(syst_error_dn));
 
                   total_syst_error += syst_error;
                   //std::cout << "per bin " << syst.name() << " " << syst_error << " " << syst_error_up << " " << syst_error_dn << std::endl;

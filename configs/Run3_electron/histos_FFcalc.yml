@@ -16,18 +16,22 @@
   yields-title: 'S5'
 
 'h_ncleanjetspass_S3':
+  y-axis-format: "%1% / bin"
   log-y: true
   sort-by-yields: true
   save-extensions: ['pdf', 'png']
 
 'h_ncleanbjetspass_S2':
+  y-axis-format: "%1% / bin"
   log-y: true
   sort-by-yields: true
   save-extensions: ['pdf', 'png']
 
 'h_tau1_decayMode_S3':
+  y-axis-format: "%1% / bin"
   save-extensions: ['pdf', 'png']
 
 'h_tau1_decayMode_gen_S3':
+  y-axis-format: "%1% / bin"
   show-onlyoverflow: true
   save-extensions: ['pdf', 'png']

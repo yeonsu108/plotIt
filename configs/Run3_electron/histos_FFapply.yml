@@ -67,6 +67,7 @@
 
 #Muon tau dR
 'h_leptau_dR_S5':
+  x-axis: "\\Delta R(e, \\tau_{h})"
   y-axis-format: "%1% / %2$.2f"
   blinded-range: [2.5, 3.9]
   save-extensions: ['pdf', 'png']

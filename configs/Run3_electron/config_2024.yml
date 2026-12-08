@@ -4,7 +4,7 @@ configuration:
   luminosity-label: '%1$.1f fb^{-1} (13.6 TeV)'
   experiment: " CMS"
   experiment-label-paper: true
-  extra-label: " WIP"
+  extra-label: " Private work"
   root: ''
   luminosity: 109820.0  # CMS_PdmVRun3Analysis.pdf p.7: 7.26+7.98+11.42+28.04+38.07+5.49+11.56 = 109.82 fb^-1, Era B excluded
   luminosity-error: 0.016

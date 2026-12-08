@@ -86,7 +86,7 @@
   signal-normalize-data: false
 
 'h_dnn_pred_bkg_S5':
-  x-axis: "p(backgroud)"
+  x-axis: "p(background)"
   y-axis: "Events"
   y-axis-format: "%1% / bin"
   log-y: true

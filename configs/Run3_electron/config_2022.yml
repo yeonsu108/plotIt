@@ -4,10 +4,10 @@ configuration:
   luminosity-label: '%1$.1f fb^{-1} (13.6 TeV)'
   experiment: " CMS"
   experiment-label-paper: true
-  extra-label: " WIP"
+  extra-label: " Private work"
   root: ''
   luminosity: 7990.0  # CMS_PdmVRun3Analysis.pdf p.14: 5.02 (C) + 2.97 (D) = 7.99 fb^-1, normtag_PHYSICS.json, Era B excluded
-  luminosity-error: 0.014
+  luminosity-error: 0.0138
   error-fill-style: 3254
   error-fill-color: "#ee556270"
   staterror-fill-style: 3145

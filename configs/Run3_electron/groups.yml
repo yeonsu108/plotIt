@@ -43,52 +43,76 @@ GFakeTau:
   legend: 'Tau MisID'
 
 GLFVSTcs:
-  line-color: '#3f90da'
+  line-color: '#008800'
+  line-width: 3
+  line-type: 1
   legend: 'ST LFV^{tce#tau}_{Scalar}'
 
 GLFVSTcv:
-  line-color: '#3f90da'
+  line-color: '#008800'
+  line-width: 3
+  line-type: 1
   legend: 'ST LFV^{tce#tau}_{Vector}'
 
 GLFVSTct:
-  line-color: '#3f90da'
+  line-color: '#008800'
+  line-width: 3
+  line-type: 1
   legend: 'ST LFV^{tce#tau}_{Tensor}'
 
 GLFVSTus:
-  line-color: '#a96b59'
+  line-color: '#006666'
+  line-width: 3
+  line-type: 1
   legend: 'ST LFV^{tue#tau}_{Scalar}'
     #legend: 'ST LFV'
 
 GLFVSTuv:
-  line-color: '#a96b59'
+  line-color: '#006666'
+  line-width: 3
+  line-type: 1
   legend: 'ST LFV^{tue#tau}_{Vector}'
 
 GLFVSTut:
-  line-color: '#a96b59'
+  line-color: '#006666'
+  line-width: 3
+  line-type: 1
   legend: 'ST LFV^{tue#tau}_{Tensor}'
 
 GLFVTTcs:
-  line-color: '#92dadd'
+  line-color: '#cc0066'
+  line-width: 3
+  line-type: 2
   legend: 'TT LFV^{tce#tau}_{Scalar}'
 
 GLFVTTcv:
-  line-color: '#92dadd'
+  line-color: '#cc0066'
+  line-width: 3
+  line-type: 2
   legend: 'TT LFV^{tce#tau}_{Vector}'
 
 GLFVTTct:
-  line-color: '#92dadd'
+  line-color: '#cc0066'
+  line-width: 3
+  line-type: 2
   legend: 'TT LFV^{tce#tau}_{Tensor}'
 
 GLFVTTus:
-  line-color: '#ffa90e'
+  line-color: '#0055ff'
+  line-width: 3
+  line-type: 2
   legend: 'TT LFV^{tue#tau}_{Scalar}'
 
 GLFVTTuv:
-  line-color: '#ffa90e'
+  line-color: '#0055ff'
+  line-width: 3
+  line-type: 2
   legend: 'TT LFV^{tue#tau}_{Vector}'
 
 GLFVTTut:
-  line-color: '#ffa90e'
+  line-color: '#0055ff'
+  line-width: 3
+  line-type: 2
   legend: 'TT LFV^{tue#tau}_{Tensor}'
 
 #############
@@ -101,27 +125,39 @@ Gtt:
 
 # resue ST colors
 GLFVcs:
-  line-color: '#3f90da'
+  line-color: '#008800'
+  line-width: 3
+  line-type: 1
   legend: 'LFV^{tce#tau}_{Scalar}'
 
 GLFVcv:
-  line-color: '#3f90da'
+  line-color: '#008800'
+  line-width: 3
+  line-type: 1
   legend: 'LFV^{tce#tau}_{Vector}'
 
 GLFVct:
-  line-color: '#3f90da'
+  line-color: '#008800'
+  line-width: 3
+  line-type: 1
   legend: 'LFV^{tce#tau}_{Tensor}'
 
 GLFVus:
-  line-color: '#a96b59'
+  line-color: '#006666'
+  line-width: 3
+  line-type: 1
   legend: 'LFV^{tue#tau}_{Scalar}'
 
 GLFVuv:
-  line-color: '#a96b59'
+  line-color: '#006666'
+  line-width: 3
+  line-type: 1
   legend: 'LFV^{tue#tau}_{Vector}'
 
 GLFVut:
-  line-color: '#a96b59'
+  line-color: '#006666'
+  line-width: 3
+  line-type: 1
   legend: 'LFV^{tue#tau}_{Tensor}'
 
 #As we never show QCD, reuse color

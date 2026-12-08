@@ -6,7 +6,7 @@
   save-extensions: ['pdf', 'png']
   for-yields: true
   yields-table-order: 0
-  yields-title: 'One muon'
+  yields-title: 'One electron'
   #post-fit: true #this only affect ratio band - no mc stat.
 
 'h_ncleanjetspass_S2':
@@ -28,7 +28,7 @@
   save-extensions: ['pdf', 'png']
   for-yields: true
   yields-table-order: 2
-  yields-title: 'OS muon tau'
+  yields-title: 'OS electron tau'
   #post-fit: true
 
 'h_ncleanjetspass_S4':

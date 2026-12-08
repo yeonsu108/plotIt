@@ -1918,7 +1918,7 @@ namespace plotIt {
                 total_syst_error_dn = 0.0;
             } else {
                 total_syst_error_up = 0.0;
-                total_syst_error_dn = std::max(temp_syst_error_up, temp_syst_error_dn);
+                total_syst_error_dn = std::min(temp_syst_error_up, temp_syst_error_dn);
             }
           }
 
