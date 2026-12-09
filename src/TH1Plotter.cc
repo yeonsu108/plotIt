@@ -1022,9 +1022,14 @@ namespace plotIt {
         //float tm = 1. - gPad->GetTopMargin();
         float bm = gPad->GetBottomMargin();
 
-        if (!(plot.log_y && plot.log_x)) {
+        if (!plot.log_x) {
             x_start = (rm - lm) * ((x_start - gPad->GetUxmin()) / (gPad->GetUxmax() - gPad->GetUxmin())) + lm;
             x_end = (rm - lm) * ((x_end - gPad->GetUxmin()) / (gPad->GetUxmax() - gPad->GetUxmin())) + lm;
+        } else {
+            Range x_range = getXRange(toDraw[0].first);
+
+            x_start = (rm - lm) * ((std::log(x_start) - std::log(x_range.start)) / (std::log(x_range.end) - std::log(x_range.start))) + lm;
+            x_end = (rm - lm) * ((std::log(x_end) - std::log(x_range.start)) / (std::log(x_range.end) - std::log(x_range.start))) + lm;
         }
 
         Position legend_position = plot.legend_position;
@@ -1032,29 +1037,6 @@ namespace plotIt {
         y_end = legend_position.y1;
 
         std::string options = "NB NDC";
-
-        if (plot.log_y) {
-            //options = options + " NDC";
-
-            //float lm = gPad->GetLeftMargin();
-            //float rm = 1. - gPad->GetRightMargin();
-            //float tm = 1. - gPad->GetTopMargin();
-            //float bm = gPad->GetBottomMargin();
-
-            if (plot.log_x) {
-                Range x_range = getXRange(toDraw[0].first);
-
-                x_start = (rm - lm) * ((std::log(x_start) - std::log(x_range.start)) / (std::log(x_range.end) - std::log(x_range.start))) + lm;
-                x_end = (rm - lm) * ((std::log(x_end) - std::log(x_range.start)) / (std::log(x_range.end) - std::log(x_range.start))) + lm;
-            }// else {
-            //    x_start = (rm - lm) * ((x_start - gPad->GetUxmin()) / (gPad->GetUxmax() - gPad->GetUxmin())) + lm;
-            //    x_end = (rm - lm) * ((x_end - gPad->GetUxmin()) / (gPad->GetUxmax() - gPad->GetUxmin())) + lm;
-            //}
-
-            y_start = bm;
-            //y_end = tm;
-            y_end = legend_position.y1;
-        }
 
         std::shared_ptr<TPave> blinded_area(new TPave(x_start, y_start, x_end, y_end, 0, options.c_str()));
         blinded_area->SetFillStyle(m_plotIt.getConfiguration().blinded_range_fill_style);

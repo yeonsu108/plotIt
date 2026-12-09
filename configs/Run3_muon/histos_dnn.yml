@@ -36,7 +36,7 @@
   x-axis: "DNN score"
   y-axis: "Events"
   y-axis-format: "%1% / bin"
-  log-y: true
+  log-y: both
   log-x: true
   sort-by-yields: true
   x-axis-range: [0.01, 100.]
@@ -57,7 +57,7 @@
   x-axis: "p(st lfv)"
   y-axis: "Events"
   y-axis-format: "%1% / bin"
-  log-y: true
+  log-y: both
   log-x: false
   blinded-range: [0.60, 0.99]
   sort-by-yields: true
@@ -73,7 +73,7 @@
   x-axis: "p(tt lfv)"
   y-axis: "Events"
   y-axis-format: "%1% / bin"
-  log-y: true
+  log-y: both
   log-x: false
   blinded-range: [0.60, 0.99]
   sort-by-yields: true
@@ -89,7 +89,7 @@
   x-axis: "p(background)"
   y-axis: "Events"
   y-axis-format: "%1% / bin"
-  log-y: true
+  log-y: both
   log-x: false
   blinded-range: [0, 0.2]
   sort-by-yields: true

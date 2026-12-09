@@ -60,6 +60,10 @@
   y-axis-format: "%1% / %2$.2f"
   save-extensions: ['pdf', 'png']
 
+#tau mass
+'h_tau1_mass_S5':
+  save-extensions: ['pdf', 'png']
+
 #tau decayMode
 'h_tau1_decayMode_S5':
   y-axis-format: "%1% / bin"
@@ -96,6 +100,10 @@
   y-axis-format: "%1% / %2$.2f"
   save-extensions: ['pdf', 'png']
 
+#jet1 mass
+'h_jet1_mass_S5':
+  save-extensions: ['pdf', 'png']
+
 
 #jet1 btag
 'h_jet1_btag_S5':
@@ -111,6 +119,10 @@
 #jet2 eta
 'h_jet2_eta_S5':
   y-axis-format: "%1% / %2$.2f"
+  save-extensions: ['pdf', 'png']
+
+#jet2 mass
+'h_jet2_mass_S5':
   save-extensions: ['pdf', 'png']
 
 
@@ -130,6 +142,10 @@
   y-axis-format: "%1% / %2$.2f"
   save-extensions: ['pdf', 'png']
 
+#jet3 mass
+'h_jet3_mass_S5':
+  save-extensions: ['pdf', 'png']
+
 
 #jet3 btag
 'h_jet3_btag_S5':
@@ -143,6 +159,33 @@
 
 'h_bjet1_eta_S5':
   y-axis-format: "%1% / %2$.2f"
+  save-extensions: ['pdf', 'png']
+
+'h_bjet1_mass_S5':
+  save-extensions: ['pdf', 'png']
+
+'h_lepmet_dPhi_S5':
+  y-axis-format: "%1% / %2$.2f"
+  blinded-range: [2, 3.1]
+  save-extensions: ['pdf', 'png']
+
+'h_taumet_dPhi_S5':
+  y-axis-format: "%1% / %2$.2f"
+  blinded-range: [0, 0.4]
+  save-extensions: ['pdf', 'png']
+
+'h_lepbjet_dR_S5':
+  y-axis-format: "%1% / %2$.2f"
+  blinded-range: [1.5, 4]
+  save-extensions: ['pdf', 'png']
+
+'h_taubjet_dR_S5':
+  y-axis-format: "%1% / %2$.2f"
+  blinded-range: [1.5, 3.9]
+  save-extensions: ['pdf', 'png']
+
+'h_leptaubjet1_mass_S5':
+  x-axis: "m(\\mu + \\tau_{h} + b) (GeV)"
   save-extensions: ['pdf', 'png']
 
 
@@ -171,6 +214,11 @@
 'h_chi2_SMW_mass_S5':
   x-axis: 'm_{W}^{hadronic} (GeV)'
   blinded-range: [30, 130]
+  save-extensions: ['pdf', 'png']
+
+'h_chi2_wqq_dR_S5':
+  y-axis-format: "%1% / %2$.2f"
+  blinded-range: [0, 1.5]
   save-extensions: ['pdf', 'png']
 
 
